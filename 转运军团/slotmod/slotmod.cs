@@ -204,7 +204,16 @@ namespace SlotMod
             using (Process game = FindGame())
             {
                 Injector.Ensure(game, Resources.DllPath());
-                return Bridge.Exchange(script, timeout);
+                string result;
+                try { result = Bridge.Exchange(script, timeout); }
+                finally
+                {
+                    // 关键：操作完成后立即卸载 Lua 桥。
+                    // 注入的桥会让游戏的原生文件写入层静默丢弃写盘（存档/报告/设置全部丢失），
+                    // 卸载后 IAT 恢复原状，游戏自己的保存机制不受影响；Lua 修改仍留在游戏内生效。
+                    Injector.UnloadBridge(game);
+                }
+                return result;
             }
         }
         private static Process FindGame()
@@ -378,6 +387,19 @@ namespace SlotMod
             }
         }
         private static void Error(string message) { throw new Win32Exception(Marshal.GetLastWin32Error(), message); }
+
+        // 通知 Lua 桥卸载（桥卸载时会恢复 IAT 挂钩，游戏写入层恢复工作）
+        public static void UnloadBridge(Process game)
+        {
+            try
+            {
+                IntPtr h = Native.OpenEventW(0x0002, false, "Local\\slotbound_lua_unload");
+                if (h == IntPtr.Zero) return;
+                Native.SetEvent(h);
+                Native.CloseHandle(h);
+            }
+            catch { }
+        }
     }
 
     internal static class Native
@@ -396,6 +418,8 @@ namespace SlotMod
         [DllImport("kernel32.dll", CharSet=CharSet.Ansi, ExactSpelling=true, SetLastError=true)] internal static extern IntPtr GetProcAddress(IntPtr module, string name);
         [DllImport("kernel32.dll", EntryPoint="GetModuleHandleExW", SetLastError=true)] internal static extern bool GetModuleHandleEx(uint flags, IntPtr address, out IntPtr module);
         [DllImport("kernel32.dll", CharSet=CharSet.Unicode, SetLastError=true)] internal static extern uint GetModuleFileName(IntPtr module, StringBuilder path, int size);
+        [DllImport("kernel32.dll", EntryPoint="OpenEventW", SetLastError=true, CharSet=CharSet.Unicode)] internal static extern IntPtr OpenEventW(uint access, bool inherit, string name);
+        [DllImport("kernel32.dll", SetLastError=true)] internal static extern bool SetEvent(IntPtr handle);
     }
 
     internal sealed class MainForm : Form
