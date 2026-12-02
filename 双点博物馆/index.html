@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>双点博物馆 存档词条编辑器</title>
+<style>
+  :root { --bg:#f4f6f8; --card:#fff; --accent:#0a7cff; --warn:#d9534f; }
+  * { box-sizing:border-box; }
+  body { font-family:"Microsoft YaHei",system-ui,sans-serif; margin:0; background:var(--bg); color:#222; }
+  header { background:var(--accent); color:#fff; padding:10px 18px; display:flex; align-items:center; gap:14px; }
+  header h1 { font-size:18px; margin:0; }
+  header .file { font-size:12px; opacity:.9; }
+  header button { margin-left:auto; }
+  button { border:0; border-radius:6px; padding:6px 14px; cursor:pointer; font-size:13px; }
+  button.primary { background:#fff; color:var(--accent); font-weight:bold; }
+  button:hover { filter:brightness(1.05); }
+  #tabs { display:flex; gap:6px; padding:8px 14px 0; align-items:center; flex-wrap:wrap; }
+  .tab { background:#dde5ee; border-radius:8px 8px 0 0; padding:6px 10px; font-size:13px; cursor:pointer;
+         display:flex; align-items:center; gap:6px; color:#445; }
+  .tab.active { background:var(--card); font-weight:bold; color:#111; }
+  .tab .x { color:#889; font-size:12px; padding:0 2px; }
+  .tab .x:hover { color:var(--warn); }
+  .tab .dirty { color:var(--warn); font-weight:bold; }
+  #openZone { margin:8px 14px 0; }
+  main { display:flex; flex-direction:column; height:calc(100vh - 110px); }
+  #drop { margin:0 14px; border:2px dashed #b8c4d0; border-radius:12px; background:var(--card);
+          padding:26px; text-align:center; color:#667; font-size:14px; }
+  #drop.drag { background:#e8f1ff; border-color:var(--accent); }
+  #workspace { display:none; gap:14px; padding:14px; flex:1; min-height:0; }
+  #staffPanel { flex:1.2; background:var(--card); border-radius:10px; overflow:auto; padding:8px; }
+  #detailPanel { flex:1; background:var(--card); border-radius:10px; overflow:auto; padding:14px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; color:#667; font-weight:600; border-bottom:2px solid #e3e8ee; padding:6px 8px; position:sticky; top:0; background:#fff;}
+  td { padding:6px 8px; border-bottom:1px solid #eef1f4; }
+  tr.sel { background:#e8f1ff; }
+  tr:hover { background:#f2f7ff; cursor:pointer; }
+  .chip { display:inline-block; background:#eef4ff; border:1px solid #d4e2ff; color:#1d5fd1;
+          border-radius:12px; padding:1px 9px; margin:1px 3px 1px 0; font-size:12px; }
+  .role { display:inline-block; padding:1px 8px; border-radius:4px; font-size:12px; background:#e9f7ef; color:#177a45; }
+  .role.expert { background:#fdf3e3; color:#a06a00; }
+  h2 { font-size:16px; margin:2px 0 10px; }
+  .traitItem { display:flex; align-items:flex-start; gap:8px; padding:7px 8px; border:1px solid #e3e8ee; border-radius:8px; margin-bottom:6px; }
+  .traitItem .cn { font-weight:bold; }
+  .traitItem .desc { color:#667; font-size:12px; white-space:pre-wrap; }
+  .traitItem button { background:var(--warn); color:#fff; padding:2px 10px; font-size:12px; }
+  .toolbar { display:flex; gap:8px; margin:8px 0; flex-wrap:wrap; }
+  .toolbar button { background:#eef1f4; }
+  #traitPicker { border-top:2px solid #e3e8ee; margin-top:12px; padding-top:10px; }
+  #pickerSearch { width:100%; padding:7px; border:1px solid #ccd; border-radius:6px; font-size:13px; }
+  .pickerList { max-height:300px; overflow:auto; margin-top:8px; }
+  .pickerItem { padding:6px 8px; border-radius:6px; cursor:pointer; }
+  .pickerItem:hover { background:#eef4ff; }
+  .catRow { margin:6px 0 2px; font-size:12px; color:#667; font-weight:bold; }
+  #balanceBox { background:#fffbe6; border:1px solid #ffe58f; border-radius:8px; padding:8px 10px; margin-bottom:10px;
+                display:flex; align-items:center; gap:8px; font-size:13px; }
+  #balanceBox input { padding:5px 8px; border:1px solid #ccd; border-radius:6px; width:140px; font-size:13px;}
+  #status { position:fixed; bottom:10px; right:14px; background:#333; color:#fff; padding:8px 14px; border-radius:8px; font-size:13px; display:none; z-index:9;}
+  .dirtyBadge { color:var(--warn); font-weight:bold; }
+  .catLabel{font-size:12px;color:#889}
+  #clipboardInfo { font-size:12px; color:#1d5fd1; background:#eef4ff; border-radius:6px; padding:3px 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>双点博物馆 存档词条编辑器</h1>
+  <span class="file">多存档标签页 · 词条可跨存档复制 · 编辑在内存中进行，保存才写盘</span>
+  <span id="dirtyBadge" class="dirtyBadge" style="display:none">● 未保存</span>
+  <button class="primary" onclick="saveAs()">💾 保存当前页</button>
+</header>
+<div id="tabs">
+  <button onclick="document.getElementById('fileInput').click()" style="background:#fff;color:var(--accent);font-weight:bold">＋ 打开存档</button>
+  <span id="clipboardInfo" style="display:none"></span>
+</div>
+<main>
+  <div id="drop">把存档文件拖到这里，或点上方"＋ 打开存档"按钮<br>
+    <span style="font-size:12px">支持 .sav / .bak · 每个文件一个独立标签页，独立解析、独立保存</span>
+    <input id="fileInput" type="file" accept=".sav,.bak" style="display:none">
+  </div>
+  <div id="workspace">
+    <div id="staffPanel">
+      <h2>员工列表（点击选中；已按岗位+级别排序）</h2>
+      <table>
+        <thead><tr><th>姓名</th><th>岗位</th><th>级别</th><th>薪水</th><th>词条</th></tr></thead>
+        <tbody id="staffBody"></tbody>
+      </table>
+    </div>
+    <div id="detailPanel">
+      <div id="saveBar" style="background:#e8f1ff;border:1px solid #c9dcff;border-radius:8px;padding:8px 10px;margin-bottom:10px;font-size:13px">
+        💾 本页保存到：<input id="savePathInput" style="flex:1;width:420px;padding:5px 8px;border:1px solid #ccd;border-radius:6px;font-size:13px">
+        <span class="catLabel">（每页独立；写入后自动核验字节数）</span>
+      </div>
+      <div id="balanceBox">
+        银行余额：<input id="balanceInput" type="number">
+        <span class="catLabel">（修改后点"保存当前页"一并写入）</span>
+      </div>
+      <h2 id="detailTitle">未选中员工</h2>
+      <div id="traitList"></div>
+      <div class="toolbar">
+        <button onclick="copyTraits()">📋 复制词条</button>
+        <button onclick="pasteTraits()">📥 粘贴到此员工</button>
+        <button onclick="syncSameRole()" style="background:#e3f7e9;color:#177a45">🔗 同步到同岗位员工</button>
+      </div>
+      <div id="traitPicker">
+        <h2>添加词条（点击行添加，可搜索）</h2>
+        <input id="pickerSearch" placeholder="搜索中文名 / 英文名 / 效果…" oninput="renderPicker()">
+        <div class="catRow">分类过滤：<select id="catFilter" onchange="renderPicker()"></select></div>
+        <div class="pickerList" id="pickerList"></div>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="status"></div>
+<script>
+const CAT_CN = {staff:'员工特质', formerjob:'前职业', guest:'访客', ghost:'幽灵', fish:'鱼类', consumable:'饮食', other:'通用', item:'物品', unknown:'未知'};
+const CAT_ORDER = ['staff','other','formerjob','guest','ghost','fish','consumable','item','unknown'];
+const ROLE_ORDER = ['专家', '助理', '勤杂工', '保安'];
+
+let tabs = {};        // key -> {name, data, sel, dirty}
+let active = null;    // current tab key
+let clipboard = null; // {guids: [], from: 'tabKey', fromName: str}
+
+function status(msg, warn) {
+  const el = document.getElementById('status');
+  el.textContent = msg; el.style.display = 'block'; el.style.background = warn ? '#b33' : '#333';
+  clearTimeout(el._t); el._t = setTimeout(()=>el.style.display='none', 6000);
+}
+function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+function roleRank(r) {
+  for (let i = 0; i < ROLE_ORDER.length; i++)
+    if (r && r.includes(ROLE_ORDER[i])) return i;
+  return 99;
+}
+function cur() { return active ? tabs[active] : null; }
+function markDirty() {
+  if (active) tabs[active].dirty = true;
+  renderTabs();
+}
+function renderTabs() {
+  const bar = document.getElementById('tabs');
+  bar.querySelectorAll('.tab').forEach(x=>x.remove());
+  for (const key of Object.keys(tabs)) {
+    const t = tabs[key];
+    const div = document.createElement('div');
+    div.className = 'tab' + (key === active ? ' active' : '');
+    div.innerHTML = `<span>${esc(t.name)}${t.dirty ? ' <span class="dirty">●</span>' : ''}</span><span class="x" title="关闭">✕</span>`;
+    div.onclick = (ev) => {
+      if (ev.target.classList.contains('x')) { closeTab(key); return; }
+      active = key; renderTabs(); showWorkspace(); renderAll();
+    };
+    bar.insertBefore(div, document.getElementById('clipboardInfo'));
+  }
+  document.getElementById('dirtyBadge').style.display =
+    (active && tabs[active].dirty) ? 'inline' : 'none';
+  const ci = document.getElementById('clipboardInfo');
+  if (clipboard) {
+    ci.style.display = 'inline';
+    ci.textContent = `📋 剪贴板：${clipboard.guids.length} 条词条（来自 ${clipboard.fromName}）`;
+  } else ci.style.display = 'none';
+}
+function showWorkspace() {
+  document.getElementById('workspace').style.display = 'flex';
+  document.getElementById('drop').style.display = 'none';
+}
+
+// ---------- open ----------
+const drop = document.getElementById('drop');
+document.body.addEventListener('dragover', e => e.preventDefault());
+document.body.addEventListener('drop', e => {
+  e.preventDefault();
+  const f = e.dataTransfer.files[0];
+  if (f) openFile(f);
+});
+document.getElementById('fileInput').addEventListener('change', e => {
+  const f = e.target.files[0];
+  if (f) openFile(f);
+  e.target.value = '';
+});
+
+function openFile(f) {
+  const fr = new FileReader();
+  fr.onload = async () => {
+    const bytes = new Uint8Array(fr.result);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 0x8000)
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    const r = await fetch('/api/load', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({name: f.name, content: btoa(bin)})});
+    const j = await r.json();
+    if (j.error) { status('打开失败: ' + j.error, true); return; }
+    tabs[j.tab] = {name: f.name, data: j.data, sel: null, dirty: false,
+                    savePath: 'C:\\Users\\Xzd19\\Downloads\\' + f.name};
+    active = j.tab;
+    renderTabs(); showWorkspace(); renderAll();
+    status('已打开 ' + f.name + '（' + j.data.staff.length + ' 名员工）');
+  };
+  fr.readAsArrayBuffer(f);
+}
+
+function closeTab(key) {
+  const t = tabs[key];
+  if (t && t.dirty && !confirm(`「${t.name}」有未保存的修改，确定关闭？`)) return;
+  delete tabs[key];
+  fetch('/api/close', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({tab: key})});
+  if (active === key) active = Object.keys(tabs)[0] || null;
+  renderTabs();
+  if (!active) { document.getElementById('workspace').style.display = 'none'; document.getElementById('drop').style.display = 'block'; }
+  else renderAll();
+}
+
+function applyData(key, d) {
+  const t = tabs[key];
+  t.data = d;
+  if (t.sel !== null && t.sel >= d.staff.length) t.sel = null;
+}
+
+// ---------- render ----------
+function renderAll() { renderStaff(); renderDetail(); renderPicker(); renderBalance(); }
+function renderBalance() {
+  const t = cur(); if (!t) return;
+  document.getElementById('balanceInput').value = t.data.balance_seg2;
+  document.getElementById('savePathInput').value = t.savePath || '';
+}
+function renderStaff() {
+  const tb = document.getElementById('staffBody');
+  tb.innerHTML = '';
+  const t = cur(); if (!t) return;
+  const sorted = t.data.staff.map((s, i) => ({s, i}))
+    .sort((a, b) =>
+      roleRank(a.s.role) - roleRank(b.s.role) ||
+      (b.s.rank || 0) - (a.s.rank || 0) ||
+      a.s.name.localeCompare(b.s.name, 'zh'));
+  sorted.forEach(({s, i}) => {
+    const tr = document.createElement('tr');
+    if (t.sel === i) tr.className = 'sel';
+    tr.innerHTML = `<td>${esc(s.name)}</td><td><span class="role ${s.role.includes('专家')?'expert':''}">${esc(s.role)}</span></td>
+      <td>${s.rank ?? ''}</td><td>${s.salary ?? ''}</td>
+      <td>${s.traits.map(x=>`<span class="chip" title="${esc(x.desc||x.cn)}">${esc(x.cn)}</span>`).join('')}</td>`;
+    tr.onclick = () => { t.sel = i; renderStaff(); renderDetail(); };
+    tb.appendChild(tr);
+  });
+}
+function renderDetail() {
+  const box = document.getElementById('traitList');
+  const title = document.getElementById('detailTitle');
+  const t = cur();
+  if (!t || t.sel === null) { title.textContent = '未选中员工'; box.innerHTML=''; return; }
+  const s = t.data.staff[t.sel];
+  title.textContent = `${esc(s.name)}（${esc(s.role)}，ID ${s.id}）— ${esc(t.name)}`;
+  box.innerHTML = '';
+  if (!s.traits.length) box.innerHTML = '<div style="color:#889">（无词条）</div>';
+  s.traits.forEach((tr, idx) => {
+    const div = document.createElement('div');
+    div.className = 'traitItem';
+    const roles = (tr.roles&&tr.roles.length) ? `<span class="catLabel">｜适用：${esc(tr.roles.join('、'))}</span>` : '';
+    div.innerHTML = `<div style="flex:1"><div class="cn">${esc(tr.cn)} <span class="catLabel">[${CAT_CN[tr.category]||tr.category}] ${tr.guid}</span>${roles}</div>
+      <div class="desc">${esc(tr.desc||'（无描述）')}</div></div>
+      <button onclick="removeTrait(${idx})">删除</button>`;
+    box.appendChild(div);
+  });
+}
+function renderPicker() {
+  const cf = document.getElementById('catFilter');
+  if (!cf.options.length)
+    cf.innerHTML = '<option value="">全部分类</option>' + CAT_ORDER.map(c=>`<option value="${c}">${CAT_CN[c]||c}</option>`).join('');
+  const q = document.getElementById('pickerSearch').value.trim().toLowerCase();
+  const cat = document.getElementById('catFilter').value;
+  const list = document.getElementById('pickerList');
+  list.innerHTML = '';
+  const t = cur(); if (!t) return;
+  let lastCat = null;
+  for (const x of (t.data.traits_lib||[])) {
+    if (cat && x.category !== cat) continue;
+    const hay = ((x.cn||'')+' '+(x.name||'')+' '+(x.desc||'')+' '+(x.roles||[]).join(' ')).toLowerCase();
+    if (q && !hay.includes(q)) continue;
+    if (x.category !== lastCat) {
+      lastCat = x.category;
+      const c = document.createElement('div'); c.className='catRow'; c.textContent = CAT_CN[x.category]||x.category;
+      list.appendChild(c);
+    }
+    const div = document.createElement('div');
+    div.className = 'pickerItem';
+    const roles = (x.roles&&x.roles.length) ? `<div class="catLabel">适用：${esc(x.roles.join('、'))}</div>` : '';
+    div.innerHTML = `<b>${esc(x.cn)}</b> <span class="catLabel">${esc(x.name)} ${x.guid}</span><div class="desc catLabel">${esc(x.desc||'')}</div>${roles}`;
+    div.onclick = () => addTrait(x.guid);
+    list.appendChild(div);
+  }
+}
+
+// ---------- edits ----------
+async function edit(body) {
+  body.tab = active;
+  const r = await fetch('/api/edit', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  const j = await r.json();
+  if (j.error) { status('失败: ' + j.error, true); return false; }
+  applyData(active, j.data);
+  markDirty(); renderAll();
+  return true;
+}
+async function addTrait(guid) {
+  const t = cur(); if (!t || t.sel === null) { status('先在左侧选中员工', true); return; }
+  if (await edit({ops:[{staffId: t.data.staff[t.sel].id, add: [guid]}]})) status('已添加（未写盘）');
+}
+async function removeTrait(idx) {
+  const t = cur();
+  const g = t.data.staff[t.sel].traits[idx].guid;
+  if (await edit({ops:[{staffId: t.data.staff[t.sel].id, remove: [g]}]})) status('已删除（未写盘）');
+}
+function copyTraits() {
+  const t = cur(); if (!t || t.sel === null) { status('先选中员工', true); return; }
+  const s = t.data.staff[t.sel];
+  clipboard = {guids: s.traits.map(x=>x.guid), from: active, fromName: t.name + ' / ' + s.name};
+  status(`已复制 ${clipboard.guids.length} 条词条（来自 ${clipboard.fromName}）`);
+  renderTabs();
+}
+async function pasteTraits() {
+  const t = cur(); if (!t || t.sel === null) { status('先选中目标员工', true); return; }
+  if (!clipboard || !clipboard.guids.length) { status('剪贴板为空', true); return; }
+  const s = t.data.staff[t.sel];
+  if (await edit({ops:[{staffId: s.id, add: clipboard.guids}]}))
+    status(`已粘贴 ${clipboard.guids.length} 条词条到「${s.name}」（未写盘）`);
+}
+async function syncSameRole() {
+  const t = cur(); if (!t || t.sel === null) { status('先选中员工', true); return; }
+  const src = t.data.staff[t.sel];
+  const set = src.traits.map(x=>x.guid);
+  if (!set.length) { status('该员工没有词条可同步', true); return; }
+  const targets = t.data.staff.filter(s => s.role === src.role && s.id !== src.id);
+  if (!targets.length) { status('没有其他同岗位员工', true); return; }
+  const names = targets.map(x => '  ' + x.name).join('\n');
+  if (!confirm('把「' + src.name + '」的 ' + set.length + ' 条词条同步给 ' + targets.length +
+      ' 名同岗位（' + src.role + '）员工？\n只补齐缺失的词条，不删除已有词条。\n受影响员工：\n' + names)) return;
+  const ops = targets.map(x => ({staffId: x.id, add: set}));
+  if (await edit({ops})) status('已同步给 ' + targets.length + ' 名同岗位员工（未写盘）');
+}
+document.getElementById('balanceInput').addEventListener('input', () => markDirty());
+document.getElementById('savePathInput').addEventListener('input', e => { if (active) tabs[active].savePath = e.target.value; });
+
+function refresh() { renderTabs(); renderAll(); status('已刷新显示'); }
+
+// ---------- save ----------
+async function saveAs() {
+  const t = cur(); if (!t) { status('没有打开的存档', true); return; }
+  const bal = parseInt(document.getElementById('balanceInput').value);
+  const body = {tab: active};
+  if (!isNaN(bal) && bal !== t.data.balance_seg2) body.balance = bal;
+  if (body.balance !== undefined) {
+    const r = await fetch('/api/edit', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+    const j = await r.json();
+    if (j.error) { status('失败: ' + j.error, true); return; }
+    applyData(active, j.data); renderAll();
+  }
+  const r = await fetch('/api/save', {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({tab: active})});
+  const j = await r.json();
+  if (j.error) { status('生成数据失败: ' + j.error, true); return; }
+  const bstr = atob(j.content);
+  const bytes = new Uint8Array(bstr.length);
+  for (let i = 0; i < bstr.length; i++) bytes[i] = bstr.charCodeAt(i);
+  if (bytes.length < 100000) { status('生成的数据异常(' + bytes.length + '字节)，已取消', true); return; }
+
+  const path = (t.savePath || '').trim();
+  if (path) {
+    const w = await fetch('/api/save', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({tab: active, path})});
+    const wj = await w.json();
+    if (wj.error) { status('写入失败: ' + wj.error, true); return; }
+    if (wj.size_check === false) { status('警告：写入后大小不一致，请勿使用该文件！', true); return; }
+    status(`已写入 ${path} ✓（${wj.written} 字节已核验，原文件备份为 backups/pre_…）`);
+    tabs[active].dirty = false; renderTabs();
+    return;
+  }
+  const blob = new Blob([bytes], {type:'application/octet-stream'});
+  const suggested = t.name.replace(/\.bak$/i, '') + '.edited.sav';
+  if (window.showSaveFilePicker) {
+    try {
+      const h = await window.showSaveFilePicker({suggestedName: suggested,
+        types: [{description: '双点博物馆存档', accept: {'application/octet-stream': ['.sav']}}]});
+      const wr = await h.createWritable();
+      await wr.write(blob); await wr.close();
+      try {
+        const f = await h.getFile();
+        if (f.size !== bytes.length) { status('警告：写入后大小不一致，请勿使用该文件！', true); return; }
+      } catch (_){}
+      status(`已保存 ${h.name} ✓（${bytes.length} 字节）`);
+      tabs[active].dirty = false; renderTabs();
+      return;
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = suggested;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  status(`已下载 ${suggested}（${bytes.length} 字节）`);
+}
+</script>
+</body>
+</html>

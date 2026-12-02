@@ -1,0 +1,218 @@
+{
+ "-1444149707": {
+  "m_Name": "Specialisation_Expert_Fantasy",
+  "cn": {
+   "Name": "奇幻",
+   "ShortDescription": "奇幻专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-1266181797": {
+  "m_Name": "Specialisation_Expert_Atlantean",
+  "cn": {
+   "Name": "海洋生物",
+   "ShortDescription": "海洋生物专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-1347783613": {
+  "m_Name": "Specialisation_Expert_Wildlife",
+  "cn": {
+   "Name": "野生动物",
+   "ShortDescription": "野生动物专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-2122461624": {
+  "m_Name": "Specialisation_Expert_Botany",
+  "cn": {
+   "Name": "植物",
+   "ShortDescription": "植物专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-528027912": {
+  "m_Name": "Specialisation_Expert_Art",
+  "cn": {
+   "Name": "艺术",
+   "ShortDescription": "艺术专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-1323999222": {
+  "m_Name": "Specialisation_Expert_AlienTech",
+  "cn": {
+   "Name": "太空",
+   "ShortDescription": "太空专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-337057890": {
+  "m_Name": "Specialisation_Expert_Ghostology",
+  "cn": {
+   "Name": "超自然",
+   "ShortDescription": "超自然专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-244157832": {
+  "m_Name": "Specialisation_Expert_Science",
+  "cn": {
+   "Name": "科学",
+   "ShortDescription": "科学专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-1005953958": {
+  "m_Name": "Specialisation_Expert_Prehistory",
+  "cn": {
+   "Name": "史前",
+   "ShortDescription": "史前专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-354031123": {
+  "m_Name": "Specialisation_Assistant",
+  "cn": {
+   "Name": "助理",
+   "ShortDescription": "助理"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 7722584599349838575
+   }
+  ]
+ },
+ "-1672964381": {
+  "m_Name": "Specialisation_Expert_Digiverse",
+  "cn": {
+   "Name": "数码",
+   "ShortDescription": "数码专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-57812548": {
+  "m_Name": "Specialisation_Janitor",
+  "cn": {
+   "Name": "勤杂工",
+   "ShortDescription": "勤杂工"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 2282880275859783807
+   }
+  ]
+ },
+ "-21082233": {
+  "m_Name": "Specialisation_SecurityGuard",
+  "cn": {
+   "Name": "保安",
+   "ShortDescription": "保安"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 8734421144044621156
+   }
+  ]
+ },
+ "-1805324525": {
+  "m_Name": "Specialisation_Expert_Thrill",
+  "cn": {
+   "Name": "游乐",
+   "ShortDescription": "游乐专家"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 29,
+    "m_PathID": 5969548757993589087
+   }
+  ]
+ },
+ "-67440772": {
+  "m_Name": "Specialisation_RobotSecurityGuard",
+  "cn": {
+   "Name": "机器保安",
+   "ShortDescription": "机器保安"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 1637022753270803740
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 3893682245291615681
+   }
+  ]
+ },
+ "-642120799": {
+  "m_Name": "Specialisation_RobotJanitor",
+  "cn": {
+   "Name": "机器勤杂工",
+   "ShortDescription": "机器勤杂工"
+  },
+  "staff_types": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 1637022753270803740
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 3893682245291615681
+   }
+  ]
+ }
+}

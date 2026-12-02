@@ -1,0 +1,2826 @@
+{
+ "-1499127811": {
+  "name": "Trait_Staff_WailonWalters",
+  "guid": -1499127811,
+  "category": "staff",
+  "cn": "无形存在",
+  "desc": "没有物质需求"
+ },
+ "-2099810571": {
+  "name": "Trait_Staff_Art_Slacker",
+  "guid": -2099810571,
+  "category": "staff",
+  "cn": "懒鬼",
+  "desc": "喜欢画火柴人\n每次休息的时间更长",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-118127": {
+  "name": "Trait_Inspiring",
+  "guid": -118127,
+  "category": "other",
+  "cn": "能说会道",
+  "desc": "提升导览能力",
+  "roles": [
+   "海洋生物专家",
+   "全部专家",
+   "野生动物专家"
+  ]
+ },
+ "-1152465519": {
+  "name": "Trait_Entertainer",
+  "guid": -1152465519,
+  "category": "other",
+  "cn": "幽默风趣",
+  "desc": "提升附近访客的娱乐度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1906258755": {
+  "name": "Trait_Staff_Adventurer",
+  "guid": -1906258755,
+  "category": "staff",
+  "cn": "环球旅行家",
+  "desc": "参加探险行动有几率会提升幸福感（+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1536390095": {
+  "name": "Trait_Drink_Thirsty",
+  "guid": -1536390095,
+  "category": "consumable",
+  "cn": "口干舌燥",
+  "desc": "更容易口渴",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-50515263": {
+  "name": "Trait_Staff_Art_Daydreamer",
+  "guid": -50515263,
+  "category": "staff",
+  "cn": "白日做梦",
+  "desc": "创作时有几率提高所需时间\n经常会打盹小睡",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-315982041": {
+  "name": "Trait_Staff_Dedicated",
+  "guid": -315982041,
+  "category": "staff",
+  "cn": "忠心耿耿",
+  "desc": "降低工资期望（-10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-2060774351": {
+  "name": "Trait_Staff_Art_SporadicGenius",
+  "guid": -2060774351,
+  "category": "staff",
+  "cn": "灵光乍现",
+  "desc": "创作时有几率提升艺术品的知识（+1），并为艺术发烧友访客提供热议度（+5）"
+ },
+ "-430276322": {
+  "name": "Trait_Staff_Disgusting",
+  "guid": -430276322,
+  "category": "staff",
+  "cn": "厕所狂徒",
+  "desc": "耗尽厕所的维护度（-100%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-767317925": {
+  "name": "Trait_Drink_JunkFoodie",
+  "guid": -767317925,
+  "category": "consumable",
+  "cn": "垃圾食品爱好者",
+  "desc": "自动贩卖机会提升幸福感（+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1521572252": {
+  "name": "Trait_Staff_Art_Kids_Bad",
+  "guid": -1521572252,
+  "category": "staff",
+  "cn": "合家不欢",
+  "desc": "降低行为艺术的品质（-1）\n减少附近儿童的娱乐度",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-2098539145": {
+  "name": "Trait_Staff_SnakeCharmer",
+  "guid": -2098539145,
+  "category": "staff",
+  "cn": "与蛇共舞",
+  "desc": "可解决“猛蛇袭击”探险事件",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1329867349": {
+  "name": "Trait_Staff_Art_Kids_Good",
+  "guid": -1329867349,
+  "category": "staff",
+  "cn": "合家欢",
+  "desc": "提升行为艺术的品质（+1）\n提升附近儿童的娱乐度",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1714628437": {
+  "name": "Trait_Speed_Fast",
+  "guid": -1714628437,
+  "category": "other",
+  "cn": "身手矫健",
+  "desc": "提升移动速度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1162786744": {
+  "name": "Trait_Staff_Art_Drink_Thirsty",
+  "guid": -1162786744,
+  "category": "staff",
+  "cn": "口干舌燥",
+  "desc": "降低行为艺术的品质（-1）\n更容易口渴",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1329702771": {
+  "name": "Trait_Staff_Art_VolatileArtist",
+  "guid": -1329702771,
+  "category": "staff",
+  "cn": "项目狂人",
+  "desc": "创作时有几率提升艺术品的热议度，并减缓维护度降低速度",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-209397089": {
+  "name": "Trait_Staff_Wildlife_HyperEcologist",
+  "guid": -209397089,
+  "category": "staff",
+  "cn": "超级生态学家",
+  "desc": "在探险行动中提升野生动物调查点的生物多样性（+6）。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-1310531511": {
+  "name": "Trait_Staff_Art_Theatrical",
+  "guid": -1310531511,
+  "category": "staff",
+  "cn": "表演型人格",
+  "desc": "提升行为艺术品质（+1）\n表演行为艺术会提升幸福感（+50%）\n导览工作会提升幸福感（+50%）",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-627012786": {
+  "name": "Trait_Staff_Art_AccidentProne",
+  "guid": -627012786,
+  "category": "staff",
+  "cn": "笨手笨脚",
+  "desc": "创作时有几率遭受伤病",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1560792184": {
+  "name": "Trait_Staff_Analytical",
+  "guid": -1560792184,
+  "category": "staff",
+  "cn": "善于分析",
+  "desc": "提升分析展示品的速度（+50%）",
+  "roles": [
+   "海洋生物专家",
+   "全部专家"
+  ]
+ },
+ "-1059620490": {
+  "name": "Trait_Staff_Art_StarGazer",
+  "guid": -1059620490,
+  "category": "staff",
+  "cn": "占星师",
+  "desc": "喜欢画宇宙星空",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-622447665": {
+  "name": "Trait_Staff_Sturdy",
+  "guid": -622447665,
+  "category": "staff",
+  "cn": "身强力壮",
+  "desc": "提升伤病的康复速度（+50%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-798428682": {
+  "name": "Trait_Staff_SecurityVision",
+  "guid": -798428682,
+  "category": "staff",
+  "cn": "眼神锐利",
+  "desc": "执行安保工作时的视野范围较大",
+  "roles": [
+   "保安",
+   "机器保安"
+  ]
+ },
+ "-755658622": {
+  "name": "Trait_Staff_Kids_Good",
+  "guid": -755658622,
+  "category": "staff",
+  "cn": "合家欢",
+  "desc": "提升附近儿童的娱乐度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1326055364": {
+  "name": "Trait_Staff_Immunity_MIA",
+  "guid": -1326055364,
+  "category": "staff",
+  "cn": "逢凶化吉",
+  "desc": "免疫所有失踪事件",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1644153663": {
+  "name": "Trait_Staff_PositiveDisposition",
+  "guid": -1644153663,
+  "category": "staff",
+  "cn": "阳光开朗",
+  "desc": "提升幸福感（+5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1316723465": {
+  "name": "Trait_Staff_Colleague_Bad",
+  "guid": -1316723465,
+  "category": "staff",
+  "cn": "坏蛋",
+  "desc": "减少附近同事的幸福感（-5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-249988082": {
+  "name": "Trait_Staff_FearOfFlying",
+  "guid": -249988082,
+  "category": "staff",
+  "cn": "晕车晕船又晕机",
+  "desc": "参加探险行动有几率会减少幸福感（-10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1826195746": {
+  "name": "Trait_Staff_Colleague_Good",
+  "guid": -1826195746,
+  "category": "staff",
+  "cn": "好人",
+  "desc": "提升附近同事的幸福感（+5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1674192257": {
+  "name": "Trait_Staff_Slacker",
+  "guid": -1674192257,
+  "category": "staff",
+  "cn": "懒鬼",
+  "desc": "每次休息的时间更长",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1344866806": {
+  "name": "Trait_Staff_Art_Workaholic",
+  "guid": -1344866806,
+  "category": "staff",
+  "cn": "打工牛马",
+  "desc": "可解决“创意枯竭”艺术工作室项目事件\n提升移动速度并减缓能量降低速度",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-641764212": {
+  "name": "Trait_Staff_AccidentProne",
+  "guid": -641764212,
+  "category": "staff",
+  "cn": "笨手笨脚",
+  "desc": "容易遭受伤病",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1360099218": {
+  "name": "Trait_Staff_SecurityVision_Bad",
+  "guid": -1360099218,
+  "category": "staff",
+  "cn": "眼神不济",
+  "desc": "执行安保工作时的视野范围较小",
+  "roles": [
+   "保安",
+   "机器保安"
+  ]
+ },
+ "-769788003": {
+  "name": "Trait_Staff_Wildlife_Insectaphillic",
+  "guid": -769788003,
+  "category": "staff",
+  "cn": "昆虫爱好者",
+  "desc": "修复昆虫展示品会提升幸福感。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-1813499844": {
+  "name": "Trait_Staff_Wildlife_SuperScooper",
+  "guid": -1813499844,
+  "category": "staff",
+  "cn": "无敌铲屎官",
+  "desc": "提升清理动物排泄物的维护速度。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-1565955158": {
+  "name": "Trait_Litterer",
+  "guid": -1565955158,
+  "category": "other",
+  "cn": "垃圾制造狂",
+  "desc": "随地乱扔垃圾",
+  "roles": [
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-2113642788": {
+  "name": "Trait_Food_DoughnutConnoisseur",
+  "guid": -2113642788,
+  "category": "consumable",
+  "cn": "甜腻小伙",
+  "desc": "甜甜圈会提升幸福感（+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1625515059": {
+  "name": "Trait_Staff_WiggysButler_MIA",
+  "guid": -1625515059,
+  "category": "staff",
+  "cn": "逢凶化吉",
+  "desc": "免疫所有失踪事件"
+ },
+ "-817759756": {
+  "name": "Trait_Staff_Art_Boring",
+  "guid": -817759756,
+  "category": "staff",
+  "cn": "枯燥乏味",
+  "desc": "降低行为艺术的品质（-1）\n降低导览能力",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-366253411": {
+  "name": "Trait_Staff_Wiggy_MIA",
+  "guid": -366253411,
+  "category": "staff",
+  "cn": "逢凶化吉",
+  "desc": "免疫所有失踪事件"
+ },
+ "-1050229431": {
+  "name": "Trait_Staff_SlowLearner",
+  "guid": -1050229431,
+  "category": "staff",
+  "cn": "不太灵光",
+  "desc": "培训速度降低（-25%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-454372896": {
+  "name": "Trait_Staff_Wildlife_LionHeart",
+  "guid": -454372896,
+  "category": "staff",
+  "cn": "狮心",
+  "desc": "容易成为野生动物展示品最喜欢的专家。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-219105109": {
+  "name": "Trait_Staff_Sensitive",
+  "guid": -219105109,
+  "category": "staff",
+  "cn": "心思细腻",
+  "desc": "不喜欢看到探险行动中发生坏事（幸福感-10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1429242812": {
+  "name": "Trait_Squeamish",
+  "guid": -1429242812,
+  "category": "other",
+  "cn": "连锁犯病",
+  "desc": "看到别人患病自己也会生病",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-168252103": {
+  "name": "Trait_Staff_Wildlife_SnakeEyes",
+  "guid": -168252103,
+  "category": "staff",
+  "cn": "蛇眼",
+  "desc": "较难成为野生动物展示品最喜欢的专家。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-56249957": {
+  "name": "Trait_Staff_Brittle",
+  "guid": -56249957,
+  "category": "staff",
+  "cn": "文弱",
+  "desc": "降低伤病的康复速度（-50%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-818007594": {
+  "name": "Trait_Staff_Art_Allergies",
+  "guid": -818007594,
+  "category": "staff",
+  "cn": "艺术性鼻炎",
+  "desc": "创作的艺术品有几率提升儿童访客的热议度（+5），但降低艺术发烧友访客的热议度（-5）",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-418648501": {
+  "name": "Trait_Staff_WailonWalters_Immunity",
+  "guid": -418648501,
+  "category": "staff",
+  "cn": "刀枪不入",
+  "desc": "免疫伤病、疾病、诅咒和失踪事件"
+ },
+ "-1101196720": {
+  "name": "Trait_Staff_NegativeDisposition",
+  "guid": -1101196720,
+  "category": "staff",
+  "cn": "心浮气躁",
+  "desc": "减少幸福感（-5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-188353364": {
+  "name": "Trait_Staff_Foodie",
+  "guid": -188353364,
+  "category": "staff",
+  "cn": "餐饮大王",
+  "desc": "在餐厅工作会提升幸福感（+50%）",
+  "roles": [
+   "助理"
+  ]
+ },
+ "-1890113181": {
+  "name": "Trait_Staff_Angler",
+  "guid": -1890113181,
+  "category": "staff",
+  "cn": "捕鱼专家",
+  "desc": "设置探险行动时添加“完美捕获”事件",
+  "roles": [
+   "海洋生物专家"
+  ]
+ },
+ "-975324029": {
+  "name": "Trait_Staff_Immunity_Illness",
+  "guid": -975324029,
+  "category": "staff",
+  "cn": "百毒不侵",
+  "desc": "免疫所有疾病",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1601237821": {
+  "name": "Trait_Staff_NaturalCraftsman",
+  "guid": -1601237821,
+  "category": "staff",
+  "cn": "心灵手巧",
+  "desc": "提升维护、工作间和安装性能模块的速度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工"
+  ]
+ },
+ "-1895587225": {
+  "name": "Trait_Staff_Art_Entertainer",
+  "guid": -1895587225,
+  "category": "staff",
+  "cn": "幽默风趣",
+  "desc": "提升行为艺术品质（+1）\n为所有行为艺术注入“欢乐”的次要情感\n提升附近访客的娱乐度",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-432303327": {
+  "name": "Trait_Staff_SeaLegs",
+  "guid": -432303327,
+  "category": "staff",
+  "cn": "拥抱大海",
+  "desc": "可解决“晕船”探险事件",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "助理"
+  ]
+ },
+ "-2113572914": {
+  "name": "Trait_Staff_Art_DestructiveArtist",
+  "guid": -2113572914,
+  "category": "staff",
+  "cn": "破坏狂艺术家",
+  "desc": "创作时有几率提高所需费用\n创作原创艺术品时会造成一片狼藉",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-507329369": {
+  "name": "Trait_Staff_Art_Pragmatic",
+  "guid": -507329369,
+  "category": "staff",
+  "cn": "雅皮士",
+  "desc": "喜欢画城市风光",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-827699550": {
+  "name": "Trait_Staff_LikesWork_Tour",
+  "guid": -827699550,
+  "category": "staff",
+  "cn": "表演型人格",
+  "desc": "导览工作会提升幸福感（+50%）",
+  "roles": [
+   "海洋生物专家",
+   "全部专家",
+   "野生动物专家"
+  ]
+ },
+ "-1373489070": {
+  "name": "Trait_Staff_Art_Whimsical",
+  "guid": -1373489070,
+  "category": "staff",
+  "cn": "天马行空",
+  "desc": "喜欢画奇思妙想",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-378497977": {
+  "name": "Trait_Staff_Art_Perfectionist",
+  "guid": -378497977,
+  "category": "staff",
+  "cn": "完美主义",
+  "desc": "创作时有几率提升展示品品质（+1）\n创作低于传奇品质的艺术品会降低幸福感",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-665122905": {
+  "name": "Trait_Staff_Bookworm",
+  "guid": -665122905,
+  "category": "staff",
+  "cn": "热爱读书",
+  "desc": "提升培训速度（+25%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-980651039": {
+  "name": "Trait_Staff_Art_Morbid",
+  "guid": -980651039,
+  "category": "staff",
+  "cn": "幸灾乐祸",
+  "desc": "创作的艺术品有几率提升哥特族访客的热议度（+5），并提升访客参观超自然展示品的热议度（+15%）。\n喜欢看到探险行动中发生坏事（幸福感+10%）",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1299045454": {
+  "name": "Trait_Staff_Art_SketchyArtist",
+  "guid": -1299045454,
+  "category": "staff",
+  "cn": "速写艺术家",
+  "desc": "创作时有几率缩短所需时间",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-454676977": {
+  "name": "Trait_Staff_MissingCurator_MIA",
+  "guid": -454676977,
+  "category": "staff",
+  "cn": "逢凶化吉",
+  "desc": "免疫所有失踪事件"
+ },
+ "-195094436": {
+  "name": "Trait_Staff_Mercenary",
+  "guid": -195094436,
+  "category": "staff",
+  "cn": "贪婪",
+  "desc": "提高工资期望（+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-1341194863": {
+  "name": "Trait_Staff_Art_RainbowEnthusiast",
+  "guid": -1341194863,
+  "category": "staff",
+  "cn": "多色派",
+  "desc": "喜欢画色彩丰富的作品",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-200981172": {
+  "name": "Trait_Food_Greedy",
+  "guid": -200981172,
+  "category": "consumable",
+  "cn": "贪吃",
+  "desc": "更容易饥饿",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-757857721": {
+  "name": "Trait_Staff_Workaholic",
+  "guid": -757857721,
+  "category": "staff",
+  "cn": "打工牛马",
+  "desc": "提升移动速度并减缓能量降低速度",
+  "roles": [
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-608625589": {
+  "name": "Trait_Food_Art_Greedy",
+  "guid": -608625589,
+  "category": "consumable",
+  "cn": "贪吃鬼",
+  "desc": "喜欢画食物\n更容易饥饿",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-308662867": {
+  "name": "Trait_Staff_PhotographicMemory",
+  "guid": -308662867,
+  "category": "staff",
+  "cn": "过目不忘",
+  "desc": "提升探险行动的调查等级（+5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "助理"
+  ]
+ },
+ "-1563749474": {
+  "name": "Trait_Staff_Kids_Bad",
+  "guid": -1563749474,
+  "category": "staff",
+  "cn": "合家不欢",
+  "desc": "减少附近儿童的娱乐度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-810769937": {
+  "name": "Trait_Staff_NiceSmellingFace",
+  "guid": -810769937,
+  "category": "staff",
+  "cn": "满面芳香",
+  "desc": "提升周围的环境值（+5%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-252669831": {
+  "name": "Trait_Staff_Art_Inspiring",
+  "guid": -252669831,
+  "category": "staff",
+  "cn": "能说会道",
+  "desc": "提升行为艺术的品质（+1）\n提升导览能力",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1503917586": {
+  "name": "Trait_Speed_Slow",
+  "guid": -1503917586,
+  "category": "other",
+  "cn": "慢吞吞",
+  "desc": "降低移动速度",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-28248634": {
+  "name": "Trait_Staff_Art_TreeHugger",
+  "guid": -28248634,
+  "category": "staff",
+  "cn": "自然派",
+  "desc": "喜欢画自然景观",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-1082046785": {
+  "name": "Trait_Staff_Wildlife_Ecologist",
+  "guid": -1082046785,
+  "category": "staff",
+  "cn": "生态学家",
+  "desc": "在探险行动中提升野生动物调查点的生物多样性（+3）。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-313584544": {
+  "name": "Trait_Staff_Morbid",
+  "guid": -313584544,
+  "category": "staff",
+  "cn": "幸灾乐祸",
+  "desc": "喜欢看到探险行动中发生坏事（幸福感+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-952169619": {
+  "name": "Trait_Staff_Art_MonochromeMogul",
+  "guid": -952169619,
+  "category": "staff",
+  "cn": "单色派",
+  "desc": "喜欢画色彩单一的作品",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-8939563": {
+  "name": "Trait_Staff_Immunity_Injured",
+  "guid": -8939563,
+  "category": "staff",
+  "cn": "坚若磐石",
+  "desc": "免疫所有伤病",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "保安",
+   "机器保安",
+   "助理"
+  ]
+ },
+ "-1301438204": {
+  "name": "Trait_Staff_Art_ReflectiveArtist",
+  "guid": -1301438204,
+  "category": "staff",
+  "cn": "反思者艺术家",
+  "desc": "创作时有几率患上“蓝色忧郁”\n提升创作原创艺术品时获得的XP",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-595729211": {
+  "name": "Trait_Staff_Art_SeaLegs",
+  "guid": -595729211,
+  "category": "staff",
+  "cn": "海之子",
+  "desc": "喜欢画海洋题材\n可解决“晕船”探险事件",
+  "roles": [
+   "艺术专家"
+  ]
+ },
+ "-137095126": {
+  "name": "Trait_Drink_CoffeeConnoisseur",
+  "guid": -137095126,
+  "category": "consumable",
+  "cn": "满脑子咖啡豆",
+  "desc": "咖啡会提升幸福感（+10%）",
+  "roles": [
+   "勤杂工",
+   "机器勤杂工",
+   "海洋生物专家",
+   "艺术专家",
+   "保安",
+   "机器保安",
+   "全部专家",
+   "野生动物专家",
+   "助理"
+  ]
+ },
+ "-440205162": {
+  "name": "Trait_Staff_Wildlife_ManuralLabour",
+  "guid": -440205162,
+  "category": "staff",
+  "cn": "不想粪斗",
+  "desc": "清理动物排泄物会降低幸福感。",
+  "roles": [
+   "野生动物专家"
+  ]
+ },
+ "-241241931": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Quartermaster",
+  "guid": -241241931,
+  "category": "formerjob",
+  "cn": "大副",
+  "desc": "船长的左膀右臂。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-301436999": {
+  "name": "Trait_Ghost_AngusGearbox_BuzzBoost",
+  "guid": -301436999,
+  "category": "ghost",
+  "cn": "大胆创意",
+  "desc": "提升访客参观疯狂机械展示品时获得的热议度。"
+ },
+ "-836524693": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Team_Hogsport",
+  "guid": -836524693,
+  "category": "ghost",
+  "cn": "霍格思波特球员",
+  "desc": "曾代表霍格思波特打比赛的奶酪球选手。霍格思波特队冲冲冲！",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-22261224": {
+  "name": "Trait_Characteristic_Fish_Monster_LagoonCreature_CannotFarm",
+  "guid": -22261224,
+  "category": "fish",
+  "cn": "来历古怪",
+  "desc": "无法在博物馆中繁殖（无法使用产卵壶）。"
+ },
+ "-706259708": {
+  "name": "Trait_Ghost_Twiggy_BuzzBoost",
+  "guid": -706259708,
+  "category": "ghost",
+  "cn": "哺乳类之王",
+  "desc": "提升访客参观大型哺乳类展示品时获得的热议度。"
+ },
+ "-1090790294": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Scribe",
+  "guid": -1090790294,
+  "category": "formerjob",
+  "cn": "驻外大使",
+  "desc": "提升访客的参观时长。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-772775982": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_PettyThief",
+  "guid": -772775982,
+  "category": "formerjob",
+  "cn": "清理员",
+  "desc": "会清理其他人留下的垃圾。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1330247990": {
+  "name": "Trait_FormerJob_Ghost_Caveman_StoryTeller",
+  "guid": -1330247990,
+  "category": "formerjob",
+  "cn": "洞穴喜剧人",
+  "desc": "提升其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-388766936": {
+  "name": "Trait_Archetype_ScienceEnthusiast",
+  "guid": -388766936,
+  "category": "guest",
+  "cn": "科学发烧友",
+  "desc": "提升参观科学展示品时获得的<color=#eac100>热议度</color>（+5%）。\n对参观过的定制装置展示品提供少量修复。"
+ },
+ "-236675364": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Unique_Humphrey",
+  "guid": -236675364,
+  "category": "formerjob",
+  "cn": "王牌双子星",
+  "desc": "提升其他灵体的平静度降低速度。\n当双胞胎的另一人在场时，效果会被抵消。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-699537210": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Cook",
+  "guid": -699537210,
+  "category": "formerjob",
+  "cn": "厨师",
+  "desc": "有几率会掉落食物给员工。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-852970665": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Psychiatrist",
+  "guid": -852970665,
+  "category": "formerjob",
+  "cn": "贤者",
+  "desc": "比其他灵体更平静。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1836284710": {
+  "name": "Trait_Ghost_HellholeHester_BuzzBoost",
+  "guid": -1836284710,
+  "category": "ghost",
+  "cn": "邪恶小天才",
+  "desc": "提升访客参观定制装置展示品时获得的热议度。"
+ },
+ "-52504843": {
+  "name": "Trait_Ghost_Bish_BuzzBoost",
+  "guid": -52504843,
+  "category": "ghost",
+  "cn": "漫步丛林",
+  "desc": "提升访客参观食人植物展示品时获得的热议度。"
+ },
+ "-1859106608": {
+  "name": "Trait_Ghost_CaptainAlternateYesterday_BuzzBoost",
+  "guid": -1859106608,
+  "category": "ghost",
+  "cn": "平行宇宙",
+  "desc": "提升访客参观星际异象展示品时获得的热议度。"
+ },
+ "-742517195": {
+  "name": "Trait_Staff_Art_FocusRage",
+  "guid": -742517195,
+  "category": "staff",
+  "cn": "愤怒恶棍",
+  "desc": "创作时有几率将“愤怒”作为次要情感融入作品\n偶尔爆发的愤怒情感会逗乐访客"
+ },
+ "-589900369": {
+  "name": "Trait_Staff_Wildlife_DogPerson",
+  "guid": -589900369,
+  "category": "staff",
+  "cn": "狗奴",
+  "desc": "修复犬科展示品会提升幸福感。"
+ },
+ "-514737845": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Jester",
+  "guid": -514737845,
+  "category": "formerjob",
+  "cn": "小丑",
+  "desc": "提升其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-542197278": {
+  "name": "Trait_Archetype_Cubism",
+  "guid": -542197278,
+  "category": "guest",
+  "cn": "立体族",
+  "desc": "提升附近访客的<color=#eac100>热议度</color>。"
+ },
+ "-1026592337": {
+  "name": "Trait_Archetype_GenericAlien",
+  "guid": -1026592337,
+  "category": "guest",
+  "cn": "太空发烧友",
+  "desc": "提升参观太空展示品时获得的<color=#eac100>热议度</color>（+5%）。"
+ },
+ "-1866494882": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Historian",
+  "guid": -1866494882,
+  "category": "formerjob",
+  "cn": "海洋野人",
+  "desc": "非常喜欢大海。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1667194369": {
+  "name": "Trait_Staff_Frozen_RemoveDanger",
+  "guid": -1667194369,
+  "category": "staff",
+  "cn": "抗冻",
+  "desc": "可解决与冰冻相关的探险行动事件",
+  "roles": [
+   "Frozen（专家）"
+  ]
+ },
+ "-41636564": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Unique_Hester",
+  "guid": -41636564,
+  "category": "formerjob",
+  "cn": "王牌双子星",
+  "desc": "提升其他灵体的平静度降低速度。\n当双胞胎的另一人在场时，效果会被抵消。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1025671343": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Hermit",
+  "guid": -1025671343,
+  "category": "formerjob",
+  "cn": "星际游侠",
+  "desc": "喜欢待在室内。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-401800735": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Comedian",
+  "guid": -401800735,
+  "category": "formerjob",
+  "cn": "喜剧人",
+  "desc": "提升其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-228168107": {
+  "name": "Trait_Archetype_Fantasy_Dwarven",
+  "guid": -228168107,
+  "category": "guest",
+  "cn": "矮人",
+  "desc": "提升参观矮人装置展示品时获得的<color=#eac100>热议度</color>（+10%）。\n吃饱度和喝饱度降低得更快。"
+ },
+ "-1525344021": {
+  "name": "Trait_Staff_Wildlife_RatPack",
+  "guid": -1525344021,
+  "category": "staff",
+  "cn": "鼠鼠之友",
+  "desc": "修复小型哺乳类展示品会提升幸福感。"
+ },
+ "-1622754911": {
+  "name": "Trait_FormerJob_Ghost_Unique_CaptainYesterday",
+  "guid": -1622754911,
+  "category": "formerjob",
+  "cn": "时间旅行者",
+  "desc": "唯一一个从隔壁次元来的人……\n人尽皆知且超越常识。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-453006513": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Musician",
+  "guid": -453006513,
+  "category": "formerjob",
+  "cn": "民谣歌手",
+  "desc": "用自己的音乐天赋提升访客的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1641734097": {
+  "name": "Trait_FormerJob_Ghost_Victorian_InteriorDecorator",
+  "guid": -1641734097,
+  "category": "formerjob",
+  "cn": "室内设计师",
+  "desc": "非常喜欢家具。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-265230116": {
+  "name": "Trait_Staff_Fantasy_DragonWorrier",
+  "guid": -265230116,
+  "category": "staff",
+  "cn": "杞龙忧天",
+  "desc": "奇幻属性降低（-2）\n参加探险行动有几率会减少幸福感（-10%）"
+ },
+ "-32047323": {
+  "name": "Trait_Staff_CheeseHero",
+  "guid": -32047323,
+  "category": "staff",
+  "cn": "知名奶酪",
+  "desc": "在奶酪月球人里很出名"
+ },
+ "-1722497630": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Painter",
+  "guid": -1722497630,
+  "category": "formerjob",
+  "cn": "艺术家",
+  "desc": "爱用灵质进行极具创意力的创作。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2137639497": {
+  "name": "Trait_Archetype_Locomotion_Goblin_Run",
+  "guid": -2137639497,
+  "category": "guest",
+  "cn": "迷你星人",
+  "desc": "没有吃饱度与喝饱度。\n参观时长基于展示品的品质和维护度。\n不受惊险强度影响，并且免疫头晕症状。"
+ },
+ "-1770300876": {
+  "name": "Trait_FormerJob_Ghost_Cheeseball_Smogley",
+  "guid": -1770300876,
+  "category": "formerjob",
+  "cn": "烟熏镇球员",
+  "desc": "共处一室的其他灵体少于两个时，平静度降低得更快。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-609911812": {
+  "name": "Trait_Ghost_CaptainDredge_BuzzBoost",
+  "guid": -609911812,
+  "category": "ghost",
+  "cn": "海底几万里",
+  "desc": "提升访客参观海怪展示品时获得的热议度。"
+ },
+ "-719463691": {
+  "name": "Trait_Staff_Fantasy_Bard_CroonerComposer",
+  "guid": -719463691,
+  "category": "staff",
+  "cn": "低吟作曲家",
+  "desc": "提升智力（+3）\n可解决“塞壬之歌”探险事件",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1375712240": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Boring",
+  "guid": -1375712240,
+  "category": "ghost",
+  "cn": "无聊死人",
+  "desc": "减少所在房间内其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-877674854": {
+  "name": "Trait_Archetype_Tourist",
+  "guid": -877674854,
+  "category": "guest",
+  "cn": "观光旅者",
+  "desc": "提升参观展示品时获得的<color=#eac100>热议度</color>（+5%）。\n在纪念品商店里的消费高于其他访客。\n喜欢拍摄展示品的照片，会导致展示品的维护度下降。"
+ },
+ "-823666396": {
+  "name": "Trait_Archetype_Clown_Humour",
+  "guid": -823666396,
+  "category": "guest",
+  "cn": "小丑",
+  "desc": "提升附近访客的娱乐度。"
+ },
+ "-1071800801": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Composer",
+  "guid": -1071800801,
+  "category": "formerjob",
+  "cn": "作曲家",
+  "desc": "用自己的音乐天赋提升访客的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2064268404": {
+  "name": "Trait_Staff_Fantasy_Bard_PowerBaladeer",
+  "guid": -2064268404,
+  "category": "staff",
+  "cn": "大力民谣歌手",
+  "desc": "提升力量（+3）\n可解决“宿命”探险事件",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-572097057": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Leader",
+  "guid": -572097057,
+  "category": "formerjob",
+  "cn": "长老",
+  "desc": "族群首领，每个房间仅可存在一名。\n减缓其他呱星人灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2047054942": {
+  "name": "Trait_FormerJob_Ghost_Goblin_LoreKeeper",
+  "guid": -2047054942,
+  "category": "formerjob",
+  "cn": "传说守护者",
+  "desc": "提升访客参观奇幻世界遗物展示品时获得的热议度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-535775124": {
+  "name": "Trait_Archetype_Fantasy_Elven",
+  "guid": -535775124,
+  "category": "guest",
+  "cn": "精灵",
+  "desc": "提升参观奇幻和植物展示品时获得的<color=#eac100>热议度</color>（+10%）。"
+ },
+ "-1851433197": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Loner",
+  "guid": -1851433197,
+  "category": "ghost",
+  "cn": "羞死人",
+  "desc": "与其他人共处一室时，平静度降低得更快。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1710690769": {
+  "name": "Trait_FormerJob_Ghost_Goblin_Jokester",
+  "guid": -1710690769,
+  "category": "formerjob",
+  "cn": "开心果",
+  "desc": "提升其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-520858002": {
+  "name": "Trait_Staff_Fantasy_Wizard",
+  "guid": -520858002,
+  "category": "staff",
+  "cn": "巫师",
+  "desc": "精通魔法，拥有不同寻常的<b>智力</b>。"
+ },
+ "-1390301403": {
+  "name": "Trait_Staff_Fantasy_Rogue_Shadow",
+  "guid": -1390301403,
+  "category": "staff",
+  "cn": "影武者",
+  "desc": "提升力量（+3）\n能量不会降低",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-949274914": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Gardener",
+  "guid": -949274914,
+  "category": "formerjob",
+  "cn": "园艺师",
+  "desc": "非常热爱大自然。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-302083795": {
+  "name": "Trait_Archetype_FerocityResistance_High",
+  "guid": -302083795,
+  "category": "guest",
+  "cn": "惊险承受能力：较高",
+  "desc": "对狂野激烈的体验已经习惯，能接受惊险强度较高的展示品。"
+ },
+ "-884576014": {
+  "name": "Trait_Staff_Fantasy_Barbarian_EarthClan",
+  "guid": -884576014,
+  "category": "staff",
+  "cn": "土之氏族",
+  "desc": "提升智力（+3）\n免疫所有伤病",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-384378018": {
+  "name": "Trait_FishHealth_FoodRequirement_Monster_LagoonCreature",
+  "guid": -384378018,
+  "category": "fish",
+  "cn": "鲜食",
+  "desc": "需要鲜食投放器来维持生命。"
+ },
+ "-1272933803": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Doctor",
+  "guid": -1272933803,
+  "category": "formerjob",
+  "cn": "高山急救师",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1505747940": {
+  "name": "Trait_Archetype_Caveman_Exhibit",
+  "guid": -1505747940,
+  "category": "guest",
+  "cn": "活生生的展示品",
+  "desc": "提升附近访客的热议度加成。"
+ },
+ "-1832359597": {
+  "name": "Trait_FormerJob_Ghost_Unique_LordBlaggard",
+  "guid": -1832359597,
+  "category": "formerjob",
+  "cn": "布拉加德领主",
+  "desc": "减缓其他灵体的平静度降低速度，万岁。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-639896605": {
+  "name": "Trait_Staff_Art_FocusDisgust",
+  "guid": -639896605,
+  "category": "staff",
+  "cn": "厌恶化身",
+  "desc": "创作时有几率将“厌恶”作为次要情感融入作品\n不在乎垃圾和脏乱"
+ },
+ "-1751745187": {
+  "name": "Trait_FormerJob_Ghost_Victorian_ChimneySweep",
+  "guid": -1751745187,
+  "category": "formerjob",
+  "cn": "烟囱清洁工",
+  "desc": "灰头土脸，风尘仆仆。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-983202307": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Blacksmith",
+  "guid": -983202307,
+  "category": "formerjob",
+  "cn": "铁匠",
+  "desc": "叮叮哐哐。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-252728460": {
+  "name": "Trait_Staff_Fantasy_Bard",
+  "guid": -252728460,
+  "category": "staff",
+  "cn": "吟游诗人",
+  "desc": "充满艺术气质，拥有超凡的<b>幸运</b>。"
+ },
+ "-629524635": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Servant",
+  "guid": -629524635,
+  "category": "formerjob",
+  "cn": "佣人",
+  "desc": "会清理其他人留下的垃圾。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1388025531": {
+  "name": "Trait_Archetype_FerocityResistance_Extreme",
+  "guid": -1388025531,
+  "category": "guest",
+  "cn": "惊险承受能力：极高",
+  "desc": "对发癫疯狂的体验已经习惯，能接受惊险强度极高的展示品。"
+ },
+ "-1933536563": {
+  "name": "Trait_FormerJob_Ghost_General_SecurityGuard",
+  "guid": -1933536563,
+  "category": "formerjob",
+  "cn": "保安",
+  "desc": "减缓其他灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2006914126": {
+  "name": "Trait_FormerJob_Ghost_General_Expert",
+  "guid": -2006914126,
+  "category": "formerjob",
+  "cn": "专家",
+  "desc": "提升访客的参观时长。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1284767452": {
+  "name": "Trait_Ghost_Bim_BuzzBoost",
+  "guid": -1284767452,
+  "category": "ghost",
+  "cn": "小小虫虫",
+  "desc": "提升访客参观昆虫展示品时获得的热议度。"
+ },
+ "-167126857": {
+  "name": "Trait_Archetype_Yeti_Elder",
+  "guid": -167126857,
+  "category": "guest",
+  "cn": "野人长老",
+  "desc": "大幅降低参观展示品时获得的<color=#eac100>热议度</color>（-15%）。\n大幅提升附近访客的<color=#60e3ff>知识</color>。\n从不乱扔垃圾。"
+ },
+ "-1621550409": {
+  "name": "Trait_Archetype_Goth",
+  "guid": -1621550409,
+  "category": "guest",
+  "cn": "哥特族",
+  "desc": "没有娱乐需求。"
+ },
+ "-1546083686": {
+  "name": "Trait_Characteristic_Fish_Monster_LagoonCreature_FishAlive",
+  "guid": -1546083686,
+  "category": "fish",
+  "cn": "脚底抹油",
+  "desc": "健康度降至0%时会逃离博物馆。"
+ },
+ "-1481323953": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Doctor",
+  "guid": -1481323953,
+  "category": "formerjob",
+  "cn": "医护人员",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-803697167": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Hunter",
+  "guid": -803697167,
+  "category": "formerjob",
+  "cn": "弓手",
+  "desc": "食物不会自己往箭上撞。"
+ },
+ "-869227231": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Librarian",
+  "guid": -869227231,
+  "category": "formerjob",
+  "cn": "图书管理员",
+  "desc": "从虫子吃人的时代起已经是书虫了。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-118031704": {
+  "name": "Trait_Staff_Eyepatch",
+  "guid": -118031704,
+  "category": "staff",
+  "cn": "眼罩",
+  "desc": "提升探险队其他成员获得的XP（+10%）"
+ },
+ "-784951109": {
+  "name": "Trait_Staff_Art_FocusSophistication",
+  "guid": -784951109,
+  "category": "staff",
+  "cn": "高雅行家",
+  "desc": "创作时有几率将“高雅”作为次要情感融入作品\n提升肠胃舒适度"
+ },
+ "-1999861292": {
+  "name": "Trait_FormerJob_Ghost_Caveman_TribeLeader",
+  "guid": -1999861292,
+  "category": "formerjob",
+  "cn": "领袖",
+  "desc": "部落首领，每个房间仅可存在一名。\n减缓其他穴居人灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-454764079": {
+  "name": "Trait_Staff_Art_FocusHumour",
+  "guid": -454764079,
+  "category": "staff",
+  "cn": "幽默大师",
+  "desc": "创作时有几率将“幽默”作为次要情感融入作品\n提升附近儿童访客的娱乐度"
+ },
+ "-1055005173": {
+  "name": "Trait_Staff_Fantasy_Dexterous",
+  "guid": -1055005173,
+  "category": "staff",
+  "cn": "技艺超群",
+  "desc": "提升敏捷（+3）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1208908761": {
+  "name": "Trait_Staff_Fantasy_DraconicDiction",
+  "guid": -1208908761,
+  "category": "staff",
+  "cn": "龙语者",
+  "desc": "精通龙族语言\n提升培训速度（+10%）\n提升奇幻属性（+1）"
+ },
+ "-1257105894": {
+  "name": "Trait_FormerJob_Ghost_Knight_Rouge",
+  "guid": -1257105894,
+  "category": "formerjob",
+  "cn": "无赖骑士",
+  "desc": "自诩为骑士团的一员。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1769102689": {
+  "name": "Trait_Staff_Frozen_Dedicated",
+  "guid": -1769102689,
+  "category": "staff",
+  "cn": "史前级通货膨胀",
+  "desc": "降低工资期望（-50%）",
+  "roles": [
+   "Frozen（专家）"
+  ]
+ },
+ "-1359009301": {
+  "name": "Trait_FormerJob_Ghost_Yeti_FrozenLover",
+  "guid": -1359009301,
+  "category": "formerjob",
+  "cn": "冰雕师",
+  "desc": "提升访客参观冰封珍品时获得的热议度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-477328780": {
+  "name": "Trait_FishHealth_TemperatureRequirement_Monster_LagoonCreature",
+  "guid": -477328780,
+  "category": "fish",
+  "cn": "温带环境",
+  "desc": "需要生活在温带环境。"
+ },
+ "-200787439": {
+  "name": "Trait_Staff_Fantasy_IceGuard",
+  "guid": -200787439,
+  "category": "staff",
+  "cn": "冰霜护盾",
+  "desc": "可解决与冰冻相关的事件",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-250498851": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Goon",
+  "guid": -250498851,
+  "category": "formerjob",
+  "cn": "保镖",
+  "desc": "喜欢待在室内。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1581128301": {
+  "name": "Trait_Staff_Fantasy_Barbarian_WindClan",
+  "guid": -1581128301,
+  "category": "staff",
+  "cn": "风之氏族",
+  "desc": "提升敏捷（+3）\n免疫所有疾病",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-2145913545": {
+  "name": "Trait_Archetype_Frogborne",
+  "guid": -2145913545,
+  "category": "guest",
+  "cn": "呱星人",
+  "desc": "降低参观展示品时获得的<color=#eac100>热议度</color>（-50%）。\n捐款时比其他访客更大方。"
+ },
+ "-1605064101": {
+  "name": "Trait_Staff_Art_FocusJoy",
+  "guid": -1605064101,
+  "category": "staff",
+  "cn": "欢乐飙客",
+  "desc": "创作时有几率将“欢乐”作为次要情感融入作品\n降低工资期望（-10%）"
+ },
+ "-428664938": {
+  "name": "Trait_Ghost_LordBlaggard_BuzzBoost",
+  "guid": -428664938,
+  "category": "ghost",
+  "cn": "琐事王",
+  "desc": "提升访客参观奇幻世界遗物展示品时获得的热议度。"
+ },
+ "-657628912": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Chief",
+  "guid": -657628912,
+  "category": "formerjob",
+  "cn": "野人名流",
+  "desc": "高山首领，每个房间仅可存在一名。\n减缓其他野人灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-275772744": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Captain",
+  "guid": -275772744,
+  "category": "formerjob",
+  "cn": "船长",
+  "desc": "船舰首领，每个房间仅可存在一名。\n减缓其他海盗灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1324389834": {
+  "name": "Trait_Staff_Fantasy_Wizard_DarkMagician",
+  "guid": -1324389834,
+  "category": "staff",
+  "cn": "黑暗术士",
+  "desc": "提升力量（+3）\n提升分析展示品的速度（+25%）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1903259666": {
+  "name": "Trait_FormerJob_Ghost_Victorian_CircusPerformer",
+  "guid": -1903259666,
+  "category": "formerjob",
+  "cn": "马戏团演员",
+  "desc": "提升其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1150137944": {
+  "name": "Trait_Staff_Fantasy_FireGuard",
+  "guid": -1150137944,
+  "category": "staff",
+  "cn": "火焰护盾",
+  "desc": "可解决与火焰相关的事件",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-2054509537": {
+  "name": "Trait_FormerJob_Ghost_Unique_MargaretFitzpocket",
+  "guid": -2054509537,
+  "category": "formerjob",
+  "cn": "艺术家",
+  "desc": "爱用灵质进行极具创意力的创作。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2090395986": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Homeless",
+  "guid": -2090395986,
+  "category": "formerjob",
+  "cn": "流浪汉",
+  "desc": "喜欢待在室内。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-510920823": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Hermit",
+  "guid": -510920823,
+  "category": "formerjob",
+  "cn": "隐士",
+  "desc": "喜欢待在室内。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-122205066": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Anoying",
+  "guid": -122205066,
+  "category": "ghost",
+  "cn": "烦死人",
+  "desc": "减少所在房间内其他灵体的平静度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1640029622": {
+  "name": "Trait_Staff_Fantasy_Rogue_Scout",
+  "guid": -1640029622,
+  "category": "staff",
+  "cn": "斥候",
+  "desc": "提升幸运（+3）\n肠胃舒适度不会降低",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1013293099": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Swabbie",
+  "guid": -1013293099,
+  "category": "formerjob",
+  "cn": "船上清洁员",
+  "desc": "会清理其他人留下的垃圾。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-101953097": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Doctor",
+  "guid": -101953097,
+  "category": "formerjob",
+  "cn": "船医",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1569381217": {
+  "name": "Trait_FormerJob_Ghost_Peasant_Squire",
+  "guid": -1569381217,
+  "category": "formerjob",
+  "cn": "骑士侍从",
+  "desc": "骑士的最佳好友。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-749987884": {
+  "name": "Trait_Archetype_EggHunter",
+  "guid": -749987884,
+  "category": "guest",
+  "cn": "彩蛋猎手",
+  "desc": "在博物馆中找到彩蛋篮子会获得加成。"
+ },
+ "-1418238270": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Funny",
+  "guid": -1418238270,
+  "category": "ghost",
+  "cn": "笑死人",
+  "desc": "提升所在房间内其他灵体的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1017808252": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Historian",
+  "guid": -1017808252,
+  "category": "formerjob",
+  "cn": "历史学家",
+  "desc": "非常喜欢黑暗时代。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1035001886": {
+  "name": "Trait_Archetype_ScubaDiver",
+  "guid": -1035001886,
+  "category": "guest",
+  "cn": "海洋生物发烧友",
+  "desc": "提升参观海洋生物展示品时获得的<color=#eac100>热议度</color> （+5%）。\n偶尔在地上形成积水。"
+ },
+ "-187095500": {
+  "name": "Trait_Ghost_HellholeHumphrey_BuzzBoost",
+  "guid": -187095500,
+  "category": "ghost",
+  "cn": "冷血动物",
+  "desc": "提升访客参观爬行类展示品时获得的热议度。"
+ },
+ "-2090207686": {
+  "name": "Trait_FormerJob_Ghost_Goblin_GobDoctor",
+  "guid": -2090207686,
+  "category": "formerjob",
+  "cn": "哥布医生",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1622616079": {
+  "name": "Trait_Staff_Frozen_ImmuneToIllness",
+  "guid": -1622616079,
+  "category": "staff",
+  "cn": "铁石心肠",
+  "desc": "免疫所有疾病",
+  "roles": [
+   "Frozen（专家）"
+  ]
+ },
+ "-2065205798": {
+  "name": "Trait_FormerJob_Ghost_Goblin_Feral",
+  "guid": -2065205798,
+  "category": "formerjob",
+  "cn": "野性哥布",
+  "desc": "适应力极强，到哪都像自己家。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1033125199": {
+  "name": "Trait_Archetype_FerocityResistance",
+  "guid": -1033125199,
+  "category": "guest",
+  "cn": "惊险承受能力：普通",
+  "desc": "对热闹欢快的体验已经习惯，能接受惊险强度普通的展示品。"
+ },
+ "-711303800": {
+  "name": "Trait_Staff_Art_FocusRomance",
+  "guid": -711303800,
+  "category": "staff",
+  "cn": "浪漫主义",
+  "desc": "创作时有几率将“浪漫”作为次要情感融入作品\n提升幸福感（+5%）"
+ },
+ "-1141329753": {
+  "name": "Trait_FormerJob_Ghost_Caveman_Hunter",
+  "guid": -1141329753,
+  "category": "formerjob",
+  "cn": "猎人",
+  "desc": "有几率为访客提供食品与饮料。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1156101258": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Elitist",
+  "guid": -1156101258,
+  "category": "ghost",
+  "cn": "难死人",
+  "desc": "和职等低于10的专家互动时，灵体的平静度降低得更快。"
+ },
+ "-2018506743": {
+  "name": "Trait_Archetype_SmallAlien",
+  "guid": -2018506743,
+  "category": "guest",
+  "cn": "迷你星人",
+  "desc": "没有吃饱度与喝饱度。\n参观时长基于展示品的品质和维护度。\n不受惊险强度影响，并且免疫头晕症状。"
+ },
+ "-70989052": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Happy",
+  "guid": -70989052,
+  "category": "ghost",
+  "cn": "开心死人",
+  "desc": "平静度降低得更慢。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1098908821": {
+  "name": "Trait_Staff_Art_FocusSorrow",
+  "guid": -1098908821,
+  "category": "staff",
+  "cn": "悲伤浪人",
+  "desc": "创作时有几率将“悲伤”作为次要情感融入作品\n偶尔会洒下一滩泪水"
+ },
+ "-1018850639": {
+  "name": "Trait_Staff_Fantasy_Bard_PestPiper",
+  "guid": -1018850639,
+  "category": "staff",
+  "cn": "鼠疫魔笛手",
+  "desc": "提升敏捷（+3）\n可解决“狂鼠病”探险事件",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1777316355": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Team_Smogley",
+  "guid": -1777316355,
+  "category": "ghost",
+  "cn": "烟熏镇球员",
+  "desc": "曾代表烟熏镇打比赛的奶酪球选手。烟熏镇队冲冲冲！",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1968615969": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Angry",
+  "guid": -1968615969,
+  "category": "ghost",
+  "cn": "哭死人",
+  "desc": "平静度降低得更快。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1070226539": {
+  "name": "Trait_Staff_Fantasy_Barbarian",
+  "guid": -1070226539,
+  "category": "staff",
+  "cn": "野蛮人",
+  "desc": "体格出众，拥有卓越的<b>力量</b>。"
+ },
+ "-1754151327": {
+  "name": "Trait_FormerJob_Ghost_General_Janitor",
+  "guid": -1754151327,
+  "category": "formerjob",
+  "cn": "勤杂工",
+  "desc": "会清理其他人留下的垃圾。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-360848216": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Singer",
+  "guid": -360848216,
+  "category": "formerjob",
+  "cn": "呱唱家",
+  "desc": "用自己的音乐天赋提升访客的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1512211354": {
+  "name": "Trait_Staff_Fantasy_Strength",
+  "guid": -1512211354,
+  "category": "staff",
+  "cn": "肌肉发达",
+  "desc": "提升力量（+3）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1579348057": {
+  "name": "Trait_Staff_Fantasy_Wizard_SpiffenmoreScholar",
+  "guid": -1579348057,
+  "category": "staff",
+  "cn": "斯皮芬多学者",
+  "desc": "提升敏捷（+3）\n提升培训速度（+25%）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1166696175": {
+  "name": "Trait_FormerJob_Ghost_Caveman_Builder",
+  "guid": -1166696175,
+  "category": "formerjob",
+  "cn": "收藏家",
+  "desc": "非常喜欢家具。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1709415195": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Musician",
+  "guid": -1709415195,
+  "category": "formerjob",
+  "cn": "高山歌手",
+  "desc": "用自己的音乐天赋提升访客的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1581936146": {
+  "name": "Trait_Staff_Fantasy_Barbarian_FireClan",
+  "guid": -1581936146,
+  "category": "staff",
+  "cn": "火之氏族",
+  "desc": "提升幸运（+3）\n免疫所有诅咒",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1999083796": {
+  "name": "Trait_Archetype_Hiker",
+  "guid": -1999083796,
+  "category": "guest",
+  "cn": "徒步旅者",
+  "desc": "降低参观展示品时获得的<color=#eac100>热议度</color>（-10%）。\n博物馆等级对留馆意愿产生较少影响。\n前往地图柜台和地图立牌可获得热议度，并额外提升留馆意愿。\n提升移动速度。"
+ },
+ "-1053234323": {
+  "name": "Trait_Archetype_GhostologyEnthusiast",
+  "guid": -1053234323,
+  "category": "guest",
+  "cn": "超自然发烧友",
+  "desc": "提升参观超自然展示品时获得的<color=#eac100>热议度</color>（+5%）。"
+ },
+ "-425406933": {
+  "name": "Trait_Archetype_Child",
+  "guid": -425406933,
+  "category": "guest",
+  "cn": "儿童",
+  "desc": "只能通过互动式展示品获得<color=#60e3ff>知识</color>。\n参观展示品获得的<color=#eac100>热议度</color>提升（+10）。\n娱乐度降低得更快。\n时不时乱丢垃圾。"
+ },
+ "-1979500710": {
+  "name": "Trait_FormerJob_Ghost_General_Assistant",
+  "guid": -1979500710,
+  "category": "formerjob",
+  "cn": "助理",
+  "desc": "提供最佳客户服务。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1959809979": {
+  "name": "Trait_Staff_Fantasy_Rogue_Herbalist",
+  "guid": -1959809979,
+  "category": "staff",
+  "cn": "草药师",
+  "desc": "提升智力（+3）\n吃饱度和喝饱度不会降低",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1808532383": {
+  "name": "Trait_Staff_Expert_ProstheticLeg",
+  "guid": -1808532383,
+  "category": "staff",
+  "cn": "生存达人",
+  "desc": "提升探险队其他成员获得的XP（+10%）"
+ },
+ "-1599384201": {
+  "name": "Trait_Staff_Fantasy_DefeatedDragon",
+  "guid": -1599384201,
+  "category": "staff",
+  "cn": "破军杀龙",
+  "desc": "奇幻属性提升（+2）\n参加探险行动有几率会提升幸福感（+10%）"
+ },
+ "-1285736931": {
+  "name": "Trait_FormerJob_Ghost_Frogborne_Scientist",
+  "guid": -1285736931,
+  "category": "formerjob",
+  "cn": "著名青蛙",
+  "desc": "驰名宇宙，提升访客参观太空展示品时获得的热议度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2133335160": {
+  "name": "Trait_Staff_Fantasy_Ranger",
+  "guid": -2133335160,
+  "category": "staff",
+  "cn": "游侠",
+  "desc": "来去无踪，身手不凡，拥有矫健的<b>敏捷</b>。"
+ },
+ "-528082258": {
+  "name": "Trait_Unique_Ghost",
+  "guid": -528082258,
+  "category": "ghost",
+  "cn": "唯一",
+  "desc": "世上仅此一位。"
+ },
+ "-340374619": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Teacher",
+  "guid": -340374619,
+  "category": "formerjob",
+  "cn": "智者",
+  "desc": "提升访客的知识。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1965685186": {
+  "name": "Trait_FormerJob_Ghost_Caveman_Healer",
+  "guid": -1965685186,
+  "category": "formerjob",
+  "cn": "治疗师",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2175194": {
+  "name": "Trait_Archetype_Fantasy_Goblin",
+  "guid": -2175194,
+  "category": "guest",
+  "cn": "哥布林",
+  "desc": "提升<color=#eac100>热议度</color>（+10%）。\n在捐款箱周围时提升环境值（+10%）。\n比其他访客捐款更少。"
+ },
+ "-1533899233": {
+  "name": "Trait_Staff_Fantasy_Wizard_Alchemist",
+  "guid": -1533899233,
+  "category": "staff",
+  "cn": "炼金术师",
+  "desc": "提升幸运（+3）\n提升工作间速度（+25%）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-491256962": {
+  "name": "Trait_FantasyExhibit_MarineLife_FishPerson",
+  "guid": -491256962,
+  "category": "fish",
+  "cn": "鱼人低语",
+  "desc": "初级员工进入水族箱后，能量将会持续减少。"
+ },
+ "-1859811093": {
+  "name": "Trait_Staff_Wildlife_LizardWizard",
+  "guid": -1859811093,
+  "category": "staff",
+  "cn": "沉迷蜥蜴",
+  "desc": "修复爬行类展示品会提升幸福感。"
+ },
+ "-1786147785": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Messy",
+  "guid": -1786147785,
+  "category": "ghost",
+  "cn": "黏死人",
+  "desc": "偶尔会掉落灵质。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2051332816": {
+  "name": "Trait_FormerJob_Ghost_Cheeseball_Flemington",
+  "guid": -2051332816,
+  "category": "formerjob",
+  "cn": "弗莱明顿球员",
+  "desc": "曾代表弗莱明顿打比赛的奶酪球选手。弗莱明顿队冲冲冲！",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1294280236": {
+  "name": "Trait_Ghost_AtlasSpiffenmore_BuzzBoost",
+  "guid": -1294280236,
+  "category": "ghost",
+  "cn": "难忘诅咒",
+  "desc": "提升访客参观诅咒物品展示品时获得的热议度。"
+ },
+ "-1748332636": {
+  "name": "Trait_FormerJob_Ghost_Knight_Nobblestead",
+  "guid": -1748332636,
+  "category": "formerjob",
+  "cn": "诺伯斯泰德骑士",
+  "desc": "诺伯斯泰德骑士团的一员。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1995610285": {
+  "name": "Trait_Staff_Fantasy_DwarvenCharm",
+  "guid": -1995610285,
+  "category": "staff",
+  "cn": "矮人庇佑",
+  "desc": "提升幸运（+5）"
+ },
+ "-1859938195": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Fisher",
+  "guid": -1859938195,
+  "category": "formerjob",
+  "cn": "捕鱼师",
+  "desc": "提升访客参观鱼类展示品时获得的热议度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1026101744": {
+  "name": "Trait_Archetype_Professor",
+  "guid": -1026101744,
+  "category": "guest",
+  "cn": "教授",
+  "desc": "降低参观展示品时获得的<color=#eac100>热议度</color>（-50%）。\n会根据<color=#60e3ff>知识</color>进行捐款，并非<color=#eac100>热议度</color>。\n提升附近访客的<color=#60e3ff>知识</color>。"
+ },
+ "-614203836": {
+  "name": "Trait_Archetype_Caveman",
+  "guid": -614203836,
+  "category": "guest",
+  "cn": "穴居人",
+  "desc": "提升参观史前展示品时获得的<color=#eac100>热议度</color>（+5%）。\n提升附近访客的<color=#eac100>热议度</color>。"
+ },
+ "-1520845253": {
+  "name": "Trait_FormerJob_Ghost_Knight_Blaggard",
+  "guid": -1520845253,
+  "category": "formerjob",
+  "cn": "布拉加德骑士",
+  "desc": "布拉加德骑士团的一员。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-587207952": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Team_Flemmington",
+  "guid": -587207952,
+  "category": "ghost",
+  "cn": "弗莱明顿球员",
+  "desc": "曾代表弗莱明顿打比赛的奶酪球选手。弗莱明顿队冲冲冲！",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-376152243": {
+  "name": "Trait_Staff_GretchenGearbox_MIA",
+  "guid": -376152243,
+  "category": "staff",
+  "cn": "逢凶化吉",
+  "desc": "免疫所有失踪事件"
+ },
+ "-1452598012": {
+  "name": "Trait_FormerJob_Ghost_Victorian_HotelStaff",
+  "guid": -1452598012,
+  "category": "staff",
+  "cn": "酒店员工",
+  "desc": "非常喜欢酒店。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1347410237": {
+  "name": "Trait_Archetype_Yeti",
+  "guid": -1347410237,
+  "category": "guest",
+  "cn": "野人",
+  "desc": "降低参观展示品时获得的<color=#eac100>热议度</color>（-10%）。\n提升附近访客的<color=#60e3ff>知识</color>。\n从不乱扔垃圾。"
+ },
+ "-95122305": {
+  "name": "Trait_FormerJob_Ghost_Unique_AtlusSpiffenmore",
+  "guid": -95122305,
+  "category": "formerjob",
+  "cn": "伟大巫师",
+  "desc": "会诅咒或祝福员工。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-728424895": {
+  "name": "Trait_Archetype_Atlantean",
+  "guid": -728424895,
+  "category": "guest",
+  "cn": "湿特兰蒂斯人",
+  "desc": "降低参观海洋生物展示品时获得的<color=#eac100>热议度</color>（-15%）。\n提升附近访客的捐款金额。"
+ },
+ "-660254571": {
+  "name": "Trait_Staff_Wildlife_CatPerson",
+  "guid": -660254571,
+  "category": "staff",
+  "cn": "猫奴",
+  "desc": "修复猫科展示品会提升幸福感。"
+ },
+ "-939736281": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Cannoneer",
+  "guid": -939736281,
+  "category": "formerjob",
+  "cn": "炮手",
+  "desc": "说话大声，像是吃了枪药……",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1969554314": {
+  "name": "Trait_Archetype_Cheesemoonger",
+  "guid": -1969554314,
+  "category": "guest",
+  "cn": "奶酪月球人",
+  "desc": "散发怡人的香气，让其他访客心情舒畅并且想吃东西。"
+ },
+ "-1613574885": {
+  "name": "Trait_FormerJob_Ghost_Yeti_AnyDecor",
+  "guid": -1613574885,
+  "category": "formerjob",
+  "cn": "旅人",
+  "desc": "适应力极强，到哪都像自己家。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1041268509": {
+  "name": "Trait_FormerJob_Ghost_Goblin_TopGoblin",
+  "guid": -1041268509,
+  "category": "formerjob",
+  "cn": "哥布林老大",
+  "desc": "减缓哥布林灵体的平静度降低速度。\n提升其他灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1065920153": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Psychiatrist",
+  "guid": -1065920153,
+  "category": "formerjob",
+  "cn": "哲学家",
+  "desc": "比其他灵体更平静。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2117499280": {
+  "name": "Trait_Staff_Fantasy_DeathDexterity",
+  "guid": -2117499280,
+  "category": "staff",
+  "cn": "死神的灵巧",
+  "desc": "提升敏捷（+10）"
+ },
+ "-578620713": {
+  "name": "Trait_Archetype_ThrillSeeker",
+  "guid": -578620713,
+  "category": "guest",
+  "cn": "游乐发烧友",
+  "desc": "不受惊险强度影响，并且免疫头晕症状。\n提升参观游乐展示品时获得的<color=#eac100>热议度</color>（+5%）。"
+ },
+ "-1650213662": {
+  "name": "Trait_FormerJob_Ghost_Yeti_Librarian",
+  "guid": -1650213662,
+  "category": "formerjob",
+  "cn": "作家",
+  "desc": "从虫子吃人的时代起已经是书虫了。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-978827069": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Cook",
+  "guid": -978827069,
+  "category": "formerjob",
+  "cn": "扒手",
+  "desc": "有几率会掉落食物给员工。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1688716662": {
+  "name": "Trait_Staff_Wildlife_Insectaphobic",
+  "guid": -1688716662,
+  "category": "staff",
+  "cn": "昆虫恐惧症",
+  "desc": "修复昆虫展示品会降低幸福感。"
+ },
+ "-1459363946": {
+  "name": "Trait_Archetype_Witch",
+  "guid": -1459363946,
+  "category": "guest",
+  "cn": "女巫",
+  "desc": "在离开博物馆前，会对员工施加魔法。"
+ },
+ "-1205997732": {
+  "name": "Trait_Staff_Wildlife_MammalMad",
+  "guid": -1205997732,
+  "category": "staff",
+  "cn": "痴迷哺乳类",
+  "desc": "修复大型哺乳类展示品会提升幸福感。"
+ },
+ "-1469232388": {
+  "name": "Trait_Staff_Wildlife_BearBrained",
+  "guid": -1469232388,
+  "category": "staff",
+  "cn": "熊头熊脑",
+  "desc": "修复熊科展示品会提升幸福感。"
+ },
+ "-1389472719": {
+  "name": "Trait_Staff_Fantasy_Intelligence",
+  "guid": -1389472719,
+  "category": "staff",
+  "cn": "聪慧",
+  "desc": "提升智力（+3）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1003195043": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Enforcer",
+  "guid": -1003195043,
+  "category": "formerjob",
+  "cn": "打手",
+  "desc": "头脑简单，四肢发达，只会动粗。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-621351955": {
+  "name": "Trait_Charactaristic_Ghost_Spirit_Social",
+  "guid": -621351955,
+  "category": "ghost",
+  "cn": "外向死人",
+  "desc": "共处一室的其他灵体少于两个时，平静度降低得更快。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1269824878": {
+  "name": "Trait_Archetype_Vampire",
+  "guid": -1269824878,
+  "category": "guest",
+  "cn": "吸血鬼",
+  "desc": "提升参观超自然展示品时获得的<color=#eac100>热议度</color>（+10%）。\n不会饥饿，也不会口渴。"
+ },
+ "-1166250260": {
+  "name": "Trait_Ghost_Biff_BuzzBoost",
+  "guid": -1166250260,
+  "category": "ghost",
+  "cn": "野外觅食",
+  "desc": "提升访客参观食用植物展示品时获得的热议度。"
+ },
+ "-349207381": {
+  "name": "Trait_Staff_Fantasy_Lucky",
+  "guid": -349207381,
+  "category": "staff",
+  "cn": "幸运儿",
+  "desc": "提升幸运（+3）",
+  "roles": [
+   "奇幻专家"
+  ]
+ },
+ "-1026555286": {
+  "name": "Trait_Staff_Wildlife_BirdBrained",
+  "guid": -1026555286,
+  "category": "staff",
+  "cn": "迷恋飞鸟",
+  "desc": "修复鸟类展示品会提升幸福感。"
+ },
+ "-1272669767": {
+  "name": "Trait_Characteristic_FIsh_Monster_LagoonCreature",
+  "guid": -1272669767,
+  "category": "fish",
+  "cn": "生物的悲泣",
+  "desc": "初级员工进入水族箱后，幸福感将会减少。"
+ },
+ "-660144948": {
+  "name": "Trait_Staff_Fantasy_DraconicStrength",
+  "guid": -660144948,
+  "category": "staff",
+  "cn": "龙之力量",
+  "desc": "提升力量（+10）"
+ },
+ "-889857986": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Troubadour",
+  "guid": -889857986,
+  "category": "formerjob",
+  "cn": "歌唱家",
+  "desc": "用自己的音乐天赋提升访客的娱乐度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-2096058830": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Teacher",
+  "guid": -2096058830,
+  "category": "formerjob",
+  "cn": "学者",
+  "desc": "提供更多知识。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1678610462": {
+  "name": "Trait_FormerJob_Ghost_Pirate_Cook",
+  "guid": -1678610462,
+  "category": "formerjob",
+  "cn": "船上厨师",
+  "desc": "有几率会掉落食物给员工。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-683677133": {
+  "name": "Trait_Staff_Fantasy_DraconicWisdom",
+  "guid": -683677133,
+  "category": "staff",
+  "cn": "龙之智慧",
+  "desc": "提升智力（+10）"
+ },
+ "-1638393530": {
+  "name": "Trait_FormerJob_Ghost_Victorian_Doctor",
+  "guid": -1638393530,
+  "category": "formerjob",
+  "cn": "医生",
+  "desc": "有几率会治疗员工的伤病。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1578020803": {
+  "name": "Trait_FormerJob_Ghost_Cheeseball_Hogsport",
+  "guid": -1578020803,
+  "category": "formerjob",
+  "cn": "霍格思波特球员",
+  "desc": "曾代表霍格思波特打比赛的奶酪球选手。霍格思波特队冲冲冲！",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-345911331": {
+  "name": "Trait_Ghost_ButchPickles_BuzzBoost",
+  "guid": -345911331,
+  "category": "ghost",
+  "cn": "永恒传奇"
+ },
+ "-2016338393": {
+  "name": "Trait_Archetype_Greenman",
+  "guid": -2016338393,
+  "category": "guest",
+  "cn": "植物发烧友",
+  "desc": "提升参观植物展示品时获得的<color=#eac100>热议度</color>（+5%）。\n看到枯萎的植物展示品时会离开博物馆。\n对参观过的植物展示品提供少量修复。"
+ },
+ "-1776313889": {
+  "name": "Trait_Archetype_ArtEnthusiast",
+  "guid": -1776313889,
+  "category": "guest",
+  "cn": "艺术发烧友",
+  "desc": "提升参观艺术展示品时获得的<color=#eac100>热议度</color>（+5%）。"
+ },
+ "-1941206440": {
+  "name": "Trait_Ghost_MargaretFitzPocket_BuzzBoost",
+  "guid": -1941206440,
+  "category": "ghost",
+  "cn": "首席菲茨普奇特",
+  "desc": "提升访客参观著名艺术品展示品时获得的热议度。"
+ },
+ "-885372599": {
+  "name": "Trait_Archetype_Clown",
+  "guid": -885372599,
+  "category": "guest",
+  "cn": "小丑",
+  "desc": "提升附近访客的娱乐度。"
+ },
+ "-1696189446": {
+  "name": "Trait_FormerJob_Ghost_Hellhole_Underboss",
+  "guid": -1696189446,
+  "category": "formerjob",
+  "cn": "小头领",
+  "desc": "减缓鬼迪方灵体的平静度降低速度。\n提升其他灵体的平静度降低速度。",
+  "roles": [
+   "幽灵"
+  ]
+ },
+ "-1042958987": {
+  "name": "Trait_AngryBirds_HaltCriminals",
+  "guid": -1042958987,
+  "category": "other",
+  "cn": "协助抓捕",
+  "desc": "会帮助保安阻止犯罪行动。"
+ },
+ "-1377875780": {
+  "name": "Trait_Staff_AberrationImpactHigh",
+  "guid": -1377875780,
+  "category": "staff",
+  "cn": "极度恐慌",
+  "desc": "能量降低速度急剧提升\n反复陷入恐慌\n因分析多种畸变鱼而精神崩溃"
+ },
+ "-915411492": {
+  "name": "Trait_AngryBirds_Bomb",
+  "guid": -915411492,
+  "category": "other",
+  "cn": "自由小鸟",
+  "desc": "一只自由自在的小鸟，会到处飞行，不需要任何饲育区。\n访客看见一只“自由小鸟”会获得热议度和知识。"
+ },
+ "-1185219234": {
+  "name": "Trait_Staff_AberrationImpactLow",
+  "guid": -1185219234,
+  "category": "staff",
+  "cn": "恐慌",
+  "desc": "能量降低速度提升\n因分析畸变鱼而感到不安"
+ },
+ "-383786883": {
+  "name": "Trait_Character_Lamb_BuzzMultiplier",
+  "guid": -383786883,
+  "category": "other",
+  "cn": "天选役器",
+  "desc": "提升访客参观博物馆教团展示品时获得的热议度。"
+ },
+ "-376827989": {
+  "name": "Trait_AngryBirds_Chuck",
+  "guid": -376827989,
+  "category": "other",
+  "cn": "自由小鸟",
+  "desc": "一只自由自在的小鸟，会到处飞行，不需要任何饲育区。\n访客看见一只“自由小鸟”会获得热议度和知识。"
+ },
+ "-1722302644": {
+  "name": "Trait_Staff_AberrationImpactMedium",
+  "guid": -1722302644,
+  "category": "staff",
+  "cn": "恐慌不安",
+  "desc": "能量降低速度大幅提升\n经常陷入恐慌\n因分析多条畸变鱼而感到痛苦"
+ },
+ "-1104738681": {
+  "name": "Trait_AngryBirds_Red",
+  "guid": -1104738681,
+  "category": "other",
+  "cn": "自由小鸟",
+  "desc": "一只自由自在的小鸟，会到处飞行，不需要任何饲育区。\n访客看见一只“自由小鸟”会获得热议度和知识。"
+ },
+ "-273377956": {
+  "name": "Trait_Character_Lamb",
+  "guid": -273377956,
+  "category": "other",
+  "cn": "洒脱小羊",
+  "desc": "一只自由自在的生物，不需要任何饲育区。\n访客看见“圣羊”会获得热议度和知识。"
+ },
+ "-1642753447": {
+  "name": "Trait_Staff_SecurityGuard",
+  "guid": -1642753447,
+  "category": "staff",
+  "cn": "保安",
+  "desc": "保安岗位的职业标识词条（入职自带）。游戏中不作为普通词条显示；删除后游戏仍会按岗位对待，但建议保留。",
+  "roles": [
+   "保安"
+  ]
+ }
+}

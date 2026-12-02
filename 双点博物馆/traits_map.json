@@ -1,0 +1,1312 @@
+{
+  "无形存在": {
+    "name": "Trait_Staff_WailonWalters",
+    "guid": -1499127811,
+    "category": "staff"
+  },
+  "懒鬼": {
+    "name": "Trait_Staff_Slacker",
+    "guid": -1674192257,
+    "category": "staff"
+  },
+  "能说会道": {
+    "name": "Trait_Staff_Art_Inspiring",
+    "guid": -252669831,
+    "category": "staff"
+  },
+  "幽默风趣": {
+    "name": "Trait_Staff_Art_Entertainer",
+    "guid": -1895587225,
+    "category": "staff"
+  },
+  "环球旅行家": {
+    "name": "Trait_Staff_Adventurer",
+    "guid": -1906258755,
+    "category": "staff"
+  },
+  "口干舌燥": {
+    "name": "Trait_Staff_Art_Drink_Thirsty",
+    "guid": -1162786744,
+    "category": "staff"
+  },
+  "白日做梦": {
+    "name": "Trait_Staff_Art_Daydreamer",
+    "guid": -50515263,
+    "category": "staff"
+  },
+  "忠心耿耿": {
+    "name": "Trait_Staff_Dedicated",
+    "guid": -315982041,
+    "category": "staff"
+  },
+  "灵光乍现": {
+    "name": "Trait_Staff_Art_SporadicGenius",
+    "guid": -2060774351,
+    "category": "staff"
+  },
+  "厕所狂徒": {
+    "name": "Trait_Staff_Disgusting",
+    "guid": -430276322,
+    "category": "staff"
+  },
+  "垃圾食品爱好者": {
+    "name": "Trait_Drink_JunkFoodie",
+    "guid": -767317925,
+    "category": "consumable"
+  },
+  "合家不欢": {
+    "name": "Trait_Staff_Kids_Bad",
+    "guid": -1563749474,
+    "category": "staff"
+  },
+  "与蛇共舞": {
+    "name": "Trait_Staff_SnakeCharmer",
+    "guid": -2098539145,
+    "category": "staff"
+  },
+  "合家欢": {
+    "name": "Trait_Staff_Kids_Good",
+    "guid": -755658622,
+    "category": "staff"
+  },
+  "身手矫健": {
+    "name": "Trait_Speed_Fast",
+    "guid": -1714628437,
+    "category": "other"
+  },
+  "项目狂人": {
+    "name": "Trait_Staff_Art_VolatileArtist",
+    "guid": -1329702771,
+    "category": "staff"
+  },
+  "超级生态学家": {
+    "name": "Trait_Staff_Wildlife_HyperEcologist",
+    "guid": -209397089,
+    "category": "staff"
+  },
+  "表演型人格": {
+    "name": "Trait_Staff_LikesWork_Tour",
+    "guid": -827699550,
+    "category": "staff"
+  },
+  "笨手笨脚": {
+    "name": "Trait_Staff_AccidentProne",
+    "guid": -641764212,
+    "category": "staff"
+  },
+  "善于分析": {
+    "name": "Trait_Staff_Analytical",
+    "guid": -1560792184,
+    "category": "staff"
+  },
+  "占星师": {
+    "name": "Trait_Staff_Art_StarGazer",
+    "guid": -1059620490,
+    "category": "staff"
+  },
+  "身强力壮": {
+    "name": "Trait_Staff_Sturdy",
+    "guid": -622447665,
+    "category": "staff"
+  },
+  "眼神锐利": {
+    "name": "Trait_Staff_SecurityVision",
+    "guid": -798428682,
+    "category": "staff"
+  },
+  "逢凶化吉": {
+    "name": "Trait_Staff_GretchenGearbox_MIA",
+    "guid": -376152243,
+    "category": "staff"
+  },
+  "阳光开朗": {
+    "name": "Trait_Staff_PositiveDisposition",
+    "guid": -1644153663,
+    "category": "staff"
+  },
+  "坏蛋": {
+    "name": "Trait_Staff_Colleague_Bad",
+    "guid": -1316723465,
+    "category": "staff"
+  },
+  "晕车晕船又晕机": {
+    "name": "Trait_Staff_FearOfFlying",
+    "guid": -249988082,
+    "category": "staff"
+  },
+  "好人": {
+    "name": "Trait_Staff_Colleague_Good",
+    "guid": -1826195746,
+    "category": "staff"
+  },
+  "打工牛马": {
+    "name": "Trait_Staff_Workaholic",
+    "guid": -757857721,
+    "category": "staff"
+  },
+  "眼神不济": {
+    "name": "Trait_Staff_SecurityVision_Bad",
+    "guid": -1360099218,
+    "category": "staff"
+  },
+  "昆虫爱好者": {
+    "name": "Trait_Staff_Wildlife_Insectaphillic",
+    "guid": -769788003,
+    "category": "staff"
+  },
+  "无敌铲屎官": {
+    "name": "Trait_Staff_Wildlife_SuperScooper",
+    "guid": -1813499844,
+    "category": "staff"
+  },
+  "垃圾制造狂": {
+    "name": "Trait_Litterer",
+    "guid": -1565955158,
+    "category": "other"
+  },
+  "甜腻小伙": {
+    "name": "Trait_Food_DoughnutConnoisseur",
+    "guid": -2113642788,
+    "category": "consumable"
+  },
+  "枯燥乏味": {
+    "name": "Trait_Staff_Art_Boring",
+    "guid": -817759756,
+    "category": "staff"
+  },
+  "不太灵光": {
+    "name": "Trait_Staff_SlowLearner",
+    "guid": -1050229431,
+    "category": "staff"
+  },
+  "狮心": {
+    "name": "Trait_Staff_Wildlife_LionHeart",
+    "guid": -454372896,
+    "category": "staff"
+  },
+  "心思细腻": {
+    "name": "Trait_Staff_Sensitive",
+    "guid": -219105109,
+    "category": "staff"
+  },
+  "连锁犯病": {
+    "name": "Trait_Squeamish",
+    "guid": -1429242812,
+    "category": "other"
+  },
+  "蛇眼": {
+    "name": "Trait_Staff_Wildlife_SnakeEyes",
+    "guid": -168252103,
+    "category": "staff"
+  },
+  "文弱": {
+    "name": "Trait_Staff_Brittle",
+    "guid": -56249957,
+    "category": "staff"
+  },
+  "艺术性鼻炎": {
+    "name": "Trait_Staff_Art_Allergies",
+    "guid": -818007594,
+    "category": "staff"
+  },
+  "刀枪不入": {
+    "name": "Trait_Staff_WailonWalters_Immunity",
+    "guid": -418648501,
+    "category": "staff"
+  },
+  "心浮气躁": {
+    "name": "Trait_Staff_NegativeDisposition",
+    "guid": -1101196720,
+    "category": "staff"
+  },
+  "餐饮女王": {
+    "name": "Trait_Staff_Foodie",
+    "guid": -188353364,
+    "category": "staff"
+  },
+  "捕鱼专家": {
+    "name": "Trait_Staff_Angler",
+    "guid": -1890113181,
+    "category": "staff"
+  },
+  "百毒不侵": {
+    "name": "Trait_Staff_Immunity_Illness",
+    "guid": -975324029,
+    "category": "staff"
+  },
+  "心灵手巧": {
+    "name": "Trait_Staff_NaturalCraftsman",
+    "guid": -1601237821,
+    "category": "staff"
+  },
+  "拥抱大海": {
+    "name": "Trait_Staff_SeaLegs",
+    "guid": -432303327,
+    "category": "staff"
+  },
+  "破坏狂艺术家": {
+    "name": "Trait_Staff_Art_DestructiveArtist",
+    "guid": -2113572914,
+    "category": "staff"
+  },
+  "雅皮士": {
+    "name": "Trait_Staff_Art_Pragmatic",
+    "guid": -507329369,
+    "category": "staff"
+  },
+  "天马行空": {
+    "name": "Trait_Staff_Art_Whimsical",
+    "guid": -1373489070,
+    "category": "staff"
+  },
+  "完美主义": {
+    "name": "Trait_Staff_Art_Perfectionist",
+    "guid": -378497977,
+    "category": "staff"
+  },
+  "热爱读书": {
+    "name": "Trait_Staff_Bookworm",
+    "guid": -665122905,
+    "category": "staff"
+  },
+  "幸灾乐祸": {
+    "name": "Trait_Staff_Morbid",
+    "guid": -313584544,
+    "category": "staff"
+  },
+  "速写艺术家": {
+    "name": "Trait_Staff_Art_SketchyArtist",
+    "guid": -1299045454,
+    "category": "staff"
+  },
+  "贪婪": {
+    "name": "Trait_Staff_Mercenary",
+    "guid": -195094436,
+    "category": "staff"
+  },
+  "多色派": {
+    "name": "Trait_Staff_Art_RainbowEnthusiast",
+    "guid": -1341194863,
+    "category": "staff"
+  },
+  "贪吃": {
+    "name": "Trait_Food_Greedy",
+    "guid": -200981172,
+    "category": "consumable"
+  },
+  "贪吃鬼": {
+    "name": "Trait_Food_Art_Greedy",
+    "guid": -608625589,
+    "category": "consumable"
+  },
+  "过目不忘": {
+    "name": "Trait_Staff_PhotographicMemory",
+    "guid": -308662867,
+    "category": "staff"
+  },
+  "满面芳香": {
+    "name": "Trait_Staff_NiceSmellingFace",
+    "guid": -810769937,
+    "category": "staff"
+  },
+  "慢吞吞": {
+    "name": "Trait_Speed_Slow",
+    "guid": -1503917586,
+    "category": "other"
+  },
+  "自然派": {
+    "name": "Trait_Staff_Art_TreeHugger",
+    "guid": -28248634,
+    "category": "staff"
+  },
+  "生态学家": {
+    "name": "Trait_Staff_Wildlife_Ecologist",
+    "guid": -1082046785,
+    "category": "staff"
+  },
+  "单色派": {
+    "name": "Trait_Staff_Art_MonochromeMogul",
+    "guid": -952169619,
+    "category": "staff"
+  },
+  "坚若磐石": {
+    "name": "Trait_Staff_Immunity_Injured",
+    "guid": -8939563,
+    "category": "staff"
+  },
+  "反思者艺术家": {
+    "name": "Trait_Staff_Art_ReflectiveArtist",
+    "guid": -1301438204,
+    "category": "staff"
+  },
+  "海之子": {
+    "name": "Trait_Staff_Art_SeaLegs",
+    "guid": -595729211,
+    "category": "staff"
+  },
+  "满脑子咖啡豆": {
+    "name": "Trait_Drink_CoffeeConnoisseur",
+    "guid": -137095126,
+    "category": "consumable"
+  },
+  "不想粪斗": {
+    "name": "Trait_Staff_Wildlife_ManuralLabour",
+    "guid": -440205162,
+    "category": "staff"
+  },
+  "大副": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Quartermaster",
+    "guid": -241241931,
+    "category": "formerjob"
+  },
+  "大胆创意": {
+    "name": "Trait_Ghost_AngusGearbox_BuzzBoost",
+    "guid": -301436999,
+    "category": "ghost"
+  },
+  "霍格思波特球员": {
+    "name": "Trait_FormerJob_Ghost_Cheeseball_Hogsport",
+    "guid": -1578020803,
+    "category": "formerjob"
+  },
+  "来历古怪": {
+    "name": "Trait_Characteristic_Fish_Monster_LagoonCreature_CannotFarm",
+    "guid": -22261224,
+    "category": "fish"
+  },
+  "哺乳类之王": {
+    "name": "Trait_Ghost_Twiggy_BuzzBoost",
+    "guid": -706259708,
+    "category": "ghost"
+  },
+  "驻外大使": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Scribe",
+    "guid": -1090790294,
+    "category": "formerjob"
+  },
+  "清理员": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_PettyThief",
+    "guid": -772775982,
+    "category": "formerjob"
+  },
+  "洞穴喜剧人": {
+    "name": "Trait_FormerJob_Ghost_Caveman_StoryTeller",
+    "guid": -1330247990,
+    "category": "formerjob"
+  },
+  "科学发烧友": {
+    "name": "Trait_Archetype_ScienceEnthusiast",
+    "guid": -388766936,
+    "category": "guest"
+  },
+  "王牌双子星": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_Unique_Hester",
+    "guid": -41636564,
+    "category": "formerjob"
+  },
+  "厨师": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Cook",
+    "guid": -699537210,
+    "category": "formerjob"
+  },
+  "贤者": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Psychiatrist",
+    "guid": -852970665,
+    "category": "formerjob"
+  },
+  "邪恶小天才": {
+    "name": "Trait_Ghost_HellholeHester_BuzzBoost",
+    "guid": -1836284710,
+    "category": "ghost"
+  },
+  "漫步丛林": {
+    "name": "Trait_Ghost_Bish_BuzzBoost",
+    "guid": -52504843,
+    "category": "ghost"
+  },
+  "平行宇宙": {
+    "name": "Trait_Ghost_CaptainAlternateYesterday_BuzzBoost",
+    "guid": -1859106608,
+    "category": "ghost"
+  },
+  "愤怒恶棍": {
+    "name": "Trait_Staff_Art_FocusRage",
+    "guid": -742517195,
+    "category": "staff"
+  },
+  "狗奴": {
+    "name": "Trait_Staff_Wildlife_DogPerson",
+    "guid": -589900369,
+    "category": "staff"
+  },
+  "小丑": {
+    "name": "Trait_Archetype_Clown",
+    "guid": -885372599,
+    "category": "guest"
+  },
+  "立体族": {
+    "name": "Trait_Archetype_Cubism",
+    "guid": -542197278,
+    "category": "guest"
+  },
+  "降低导览能力": {
+    "name": "Trait_Character_Genie",
+    "guid": -1214800483,
+    "category": "other"
+  },
+  "太空发烧友": {
+    "name": "Trait_Archetype_GenericAlien",
+    "guid": -1026592337,
+    "category": "guest"
+  },
+  "海洋野人": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Historian",
+    "guid": -1866494882,
+    "category": "formerjob"
+  },
+  "抗冻": {
+    "name": "Trait_Staff_Frozen_RemoveDanger",
+    "guid": -1667194369,
+    "category": "staff"
+  },
+  "星际游侠": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Hermit",
+    "guid": -1025671343,
+    "category": "formerjob"
+  },
+  "喜剧人": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Comedian",
+    "guid": -401800735,
+    "category": "formerjob"
+  },
+  "矮人": {
+    "name": "Trait_Archetype_Fantasy_Dwarven",
+    "guid": -228168107,
+    "category": "guest"
+  },
+  "鼠鼠之友": {
+    "name": "Trait_Staff_Wildlife_RatPack",
+    "guid": -1525344021,
+    "category": "staff"
+  },
+  "时间旅行者": {
+    "name": "Trait_FormerJob_Ghost_Unique_CaptainYesterday",
+    "guid": -1622754911,
+    "category": "formerjob"
+  },
+  "民谣歌手": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Musician",
+    "guid": -453006513,
+    "category": "formerjob"
+  },
+  "室内设计师": {
+    "name": "Trait_FormerJob_Ghost_Victorian_InteriorDecorator",
+    "guid": -1641734097,
+    "category": "formerjob"
+  },
+  "杞龙忧天": {
+    "name": "Trait_Staff_Fantasy_DragonWorrier",
+    "guid": -265230116,
+    "category": "staff"
+  },
+  "知名奶酪": {
+    "name": "Trait_Staff_CheeseHero",
+    "guid": -32047323,
+    "category": "staff"
+  },
+  "艺术家": {
+    "name": "Trait_FormerJob_Ghost_Unique_MargaretFitzpocket",
+    "guid": -2054509537,
+    "category": "formerjob"
+  },
+  "迷你星人": {
+    "name": "Trait_Archetype_SmallAlien",
+    "guid": -2018506743,
+    "category": "guest"
+  },
+  "烟熏镇球员": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Team_Smogley",
+    "guid": -1777316355,
+    "category": "ghost"
+  },
+  "海底几万里": {
+    "name": "Trait_Ghost_CaptainDredge_BuzzBoost",
+    "guid": -609911812,
+    "category": "ghost"
+  },
+  "低吟作曲家": {
+    "name": "Trait_Staff_Fantasy_Bard_CroonerComposer",
+    "guid": -719463691,
+    "category": "staff"
+  },
+  "无聊死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Boring",
+    "guid": -1375712240,
+    "category": "ghost"
+  },
+  "观光旅者": {
+    "name": "Trait_Archetype_Tourist",
+    "guid": -877674854,
+    "category": "guest"
+  },
+  "作曲家": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Composer",
+    "guid": -1071800801,
+    "category": "formerjob"
+  },
+  "大力民谣歌手": {
+    "name": "Trait_Staff_Fantasy_Bard_PowerBaladeer",
+    "guid": -2064268404,
+    "category": "staff"
+  },
+  "长老": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Leader",
+    "guid": -572097057,
+    "category": "formerjob"
+  },
+  "传说守护者": {
+    "name": "Trait_FormerJob_Ghost_Goblin_LoreKeeper",
+    "guid": -2047054942,
+    "category": "formerjob"
+  },
+  "精灵": {
+    "name": "Trait_Archetype_Fantasy_Elven",
+    "guid": -535775124,
+    "category": "guest"
+  },
+  "羞死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Loner",
+    "guid": -1851433197,
+    "category": "ghost"
+  },
+  "开心果": {
+    "name": "Trait_FormerJob_Ghost_Goblin_Jokester",
+    "guid": -1710690769,
+    "category": "formerjob"
+  },
+  "巫师": {
+    "name": "Trait_Staff_Fantasy_Wizard",
+    "guid": -520858002,
+    "category": "staff"
+  },
+  "影武者": {
+    "name": "Trait_Staff_Fantasy_Rogue_Shadow",
+    "guid": -1390301403,
+    "category": "staff"
+  },
+  "园艺师": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Gardener",
+    "guid": -949274914,
+    "category": "formerjob"
+  },
+  "惊险承受能力：较高": {
+    "name": "Trait_Archetype_FerocityResistance_High",
+    "guid": -302083795,
+    "category": "guest"
+  },
+  "土之氏族": {
+    "name": "Trait_Staff_Fantasy_Barbarian_EarthClan",
+    "guid": -884576014,
+    "category": "staff"
+  },
+  "鲜食": {
+    "name": "Trait_FishHealth_FoodRequirement_Monster_LagoonCreature",
+    "guid": -384378018,
+    "category": "fish"
+  },
+  "高山急救师": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Doctor",
+    "guid": -1272933803,
+    "category": "formerjob"
+  },
+  "活生生的展示品": {
+    "name": "Trait_Archetype_Caveman_Exhibit",
+    "guid": -1505747940,
+    "category": "guest"
+  },
+  "布拉加德领主": {
+    "name": "Trait_FormerJob_Ghost_Unique_LordBlaggard",
+    "guid": -1832359597,
+    "category": "formerjob"
+  },
+  "厌恶化身": {
+    "name": "Trait_Staff_Art_FocusDisgust",
+    "guid": -639896605,
+    "category": "staff"
+  },
+  "烟囱清洁工": {
+    "name": "Trait_FormerJob_Ghost_Victorian_ChimneySweep",
+    "guid": -1751745187,
+    "category": "formerjob"
+  },
+  "铁匠": {
+    "name": "Trait_FormerJob_Ghost_Peasant_Blacksmith",
+    "guid": -983202307,
+    "category": "formerjob"
+  },
+  "吟游诗人": {
+    "name": "Trait_Staff_Fantasy_Bard",
+    "guid": -252728460,
+    "category": "staff"
+  },
+  "佣人": {
+    "name": "Trait_FormerJob_Ghost_Peasant_Servant",
+    "guid": -629524635,
+    "category": "formerjob"
+  },
+  "惊险承受能力：极高": {
+    "name": "Trait_Archetype_FerocityResistance_Extreme",
+    "guid": -1388025531,
+    "category": "guest"
+  },
+  "保安": {
+    "name": "Trait_FormerJob_Ghost_General_SecurityGuard",
+    "guid": -1933536563,
+    "category": "formerjob"
+  },
+  "专家": {
+    "name": "Trait_FormerJob_Ghost_General_Expert",
+    "guid": -2006914126,
+    "category": "formerjob"
+  },
+  "小小虫虫": {
+    "name": "Trait_Ghost_Bim_BuzzBoost",
+    "guid": -1284767452,
+    "category": "ghost"
+  },
+  "野人长老": {
+    "name": "Trait_Archetype_Yeti_Elder",
+    "guid": -167126857,
+    "category": "guest"
+  },
+  "哥特族": {
+    "name": "Trait_Archetype_Goth",
+    "guid": -1621550409,
+    "category": "guest"
+  },
+  "脚底抹油": {
+    "name": "Trait_Characteristic_Fish_Monster_LagoonCreature_FishAlive",
+    "guid": -1546083686,
+    "category": "fish"
+  },
+  "医护人员": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Doctor",
+    "guid": -1481323953,
+    "category": "formerjob"
+  },
+  "弓手": {
+    "name": "Trait_FormerJob_Ghost_Peasant_Hunter",
+    "guid": -803697167,
+    "category": "formerjob"
+  },
+  "图书管理员": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Librarian",
+    "guid": -869227231,
+    "category": "formerjob"
+  },
+  "眼罩": {
+    "name": "Trait_Staff_Eyepatch",
+    "guid": -118031704,
+    "category": "staff"
+  },
+  "高雅行家": {
+    "name": "Trait_Staff_Art_FocusSophistication",
+    "guid": -784951109,
+    "category": "staff"
+  },
+  "领袖": {
+    "name": "Trait_FormerJob_Ghost_Caveman_TribeLeader",
+    "guid": -1999861292,
+    "category": "formerjob"
+  },
+  "幽默大师": {
+    "name": "Trait_Staff_Art_FocusHumour",
+    "guid": -454764079,
+    "category": "staff"
+  },
+  "技艺超群": {
+    "name": "Trait_Staff_Fantasy_Dexterous",
+    "guid": -1055005173,
+    "category": "staff"
+  },
+  "龙语者": {
+    "name": "Trait_Staff_Fantasy_DraconicDiction",
+    "guid": -1208908761,
+    "category": "staff"
+  },
+  "无赖骑士": {
+    "name": "Trait_FormerJob_Ghost_Knight_Rouge",
+    "guid": -1257105894,
+    "category": "formerjob"
+  },
+  "史前级通货膨胀": {
+    "name": "Trait_Staff_Frozen_Dedicated",
+    "guid": -1769102689,
+    "category": "staff"
+  },
+  "冰雕师": {
+    "name": "Trait_FormerJob_Ghost_Yeti_FrozenLover",
+    "guid": -1359009301,
+    "category": "formerjob"
+  },
+  "温带环境": {
+    "name": "Trait_FishHealth_TemperatureRequirement_Monster_LagoonCreature",
+    "guid": -477328780,
+    "category": "fish"
+  },
+  "冰霜护盾": {
+    "name": "Trait_Staff_Fantasy_IceGuard",
+    "guid": -200787439,
+    "category": "staff"
+  },
+  "保镖": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_Goon",
+    "guid": -250498851,
+    "category": "formerjob"
+  },
+  "风之氏族": {
+    "name": "Trait_Staff_Fantasy_Barbarian_WindClan",
+    "guid": -1581128301,
+    "category": "staff"
+  },
+  "呱星人": {
+    "name": "Trait_Archetype_Frogborne",
+    "guid": -2145913545,
+    "category": "guest"
+  },
+  "欢乐飙客": {
+    "name": "Trait_Staff_Art_FocusJoy",
+    "guid": -1605064101,
+    "category": "staff"
+  },
+  "琐事王": {
+    "name": "Trait_Ghost_LordBlaggard_BuzzBoost",
+    "guid": -428664938,
+    "category": "ghost"
+  },
+  "野人名流": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Chief",
+    "guid": -657628912,
+    "category": "formerjob"
+  },
+  "船长": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Captain",
+    "guid": -275772744,
+    "category": "formerjob"
+  },
+  "黑暗术士": {
+    "name": "Trait_Staff_Fantasy_Wizard_DarkMagician",
+    "guid": -1324389834,
+    "category": "staff"
+  },
+  "马戏团演员": {
+    "name": "Trait_FormerJob_Ghost_Victorian_CircusPerformer",
+    "guid": -1903259666,
+    "category": "formerjob"
+  },
+  "火焰护盾": {
+    "name": "Trait_Staff_Fantasy_FireGuard",
+    "guid": -1150137944,
+    "category": "staff"
+  },
+  "流浪汉": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Homeless",
+    "guid": -2090395986,
+    "category": "formerjob"
+  },
+  "隐士": {
+    "name": "Trait_FormerJob_Ghost_Peasant_Hermit",
+    "guid": -510920823,
+    "category": "formerjob"
+  },
+  "烦死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Anoying",
+    "guid": -122205066,
+    "category": "ghost"
+  },
+  "斥候": {
+    "name": "Trait_Staff_Fantasy_Rogue_Scout",
+    "guid": -1640029622,
+    "category": "staff"
+  },
+  "船上清洁员": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Swabbie",
+    "guid": -1013293099,
+    "category": "formerjob"
+  },
+  "船医": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Doctor",
+    "guid": -101953097,
+    "category": "formerjob"
+  },
+  "骑士侍从": {
+    "name": "Trait_FormerJob_Ghost_Peasant_Squire",
+    "guid": -1569381217,
+    "category": "formerjob"
+  },
+  "彩蛋猎手": {
+    "name": "Trait_Archetype_EggHunter",
+    "guid": -749987884,
+    "category": "guest"
+  },
+  "笑死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Funny",
+    "guid": -1418238270,
+    "category": "ghost"
+  },
+  "历史学家": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Historian",
+    "guid": -1017808252,
+    "category": "formerjob"
+  },
+  "海洋生物发烧友": {
+    "name": "Trait_Archetype_ScubaDiver",
+    "guid": -1035001886,
+    "category": "guest"
+  },
+  "冷血动物": {
+    "name": "Trait_Ghost_HellholeHumphrey_BuzzBoost",
+    "guid": -187095500,
+    "category": "ghost"
+  },
+  "哥布医生": {
+    "name": "Trait_FormerJob_Ghost_Goblin_GobDoctor",
+    "guid": -2090207686,
+    "category": "formerjob"
+  },
+  "铁石心肠": {
+    "name": "Trait_Staff_Frozen_ImmuneToIllness",
+    "guid": -1622616079,
+    "category": "staff"
+  },
+  "野性哥布": {
+    "name": "Trait_FormerJob_Ghost_Goblin_Feral",
+    "guid": -2065205798,
+    "category": "formerjob"
+  },
+  "惊险承受能力：普通": {
+    "name": "Trait_Archetype_FerocityResistance",
+    "guid": -1033125199,
+    "category": "guest"
+  },
+  "浪漫主义": {
+    "name": "Trait_Staff_Art_FocusRomance",
+    "guid": -711303800,
+    "category": "staff"
+  },
+  "猎人": {
+    "name": "Trait_FormerJob_Ghost_Caveman_Hunter",
+    "guid": -1141329753,
+    "category": "formerjob"
+  },
+  "难死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Elitist",
+    "guid": -1156101258,
+    "category": "ghost"
+  },
+  "开心死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Happy",
+    "guid": -70989052,
+    "category": "ghost"
+  },
+  "悲伤浪人": {
+    "name": "Trait_Staff_Art_FocusSorrow",
+    "guid": -1098908821,
+    "category": "staff"
+  },
+  "鼠疫魔笛手": {
+    "name": "Trait_Staff_Fantasy_Bard_PestPiper",
+    "guid": -1018850639,
+    "category": "staff"
+  },
+  "哭死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Angry",
+    "guid": -1968615969,
+    "category": "ghost"
+  },
+  "野蛮人": {
+    "name": "Trait_Staff_Fantasy_Barbarian",
+    "guid": -1070226539,
+    "category": "staff"
+  },
+  "勤杂工": {
+    "name": "Trait_FormerJob_Ghost_General_Janitor",
+    "guid": -1754151327,
+    "category": "formerjob"
+  },
+  "呱唱家": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Singer",
+    "guid": -360848216,
+    "category": "formerjob"
+  },
+  "肌肉发达": {
+    "name": "Trait_Staff_Fantasy_Strength",
+    "guid": -1512211354,
+    "category": "staff"
+  },
+  "斯皮芬多学者": {
+    "name": "Trait_Staff_Fantasy_Wizard_SpiffenmoreScholar",
+    "guid": -1579348057,
+    "category": "staff"
+  },
+  "收藏家": {
+    "name": "Trait_FormerJob_Ghost_Caveman_Builder",
+    "guid": -1166696175,
+    "category": "formerjob"
+  },
+  "高山歌手": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Musician",
+    "guid": -1709415195,
+    "category": "formerjob"
+  },
+  "火之氏族": {
+    "name": "Trait_Staff_Fantasy_Barbarian_FireClan",
+    "guid": -1581936146,
+    "category": "staff"
+  },
+  "徒步旅者": {
+    "name": "Trait_Archetype_Hiker",
+    "guid": -1999083796,
+    "category": "guest"
+  },
+  "超自然发烧友": {
+    "name": "Trait_Archetype_GhostologyEnthusiast",
+    "guid": -1053234323,
+    "category": "guest"
+  },
+  "儿童": {
+    "name": "Trait_Archetype_Child",
+    "guid": -425406933,
+    "category": "guest"
+  },
+  "助理": {
+    "name": "Trait_FormerJob_Ghost_General_Assistant",
+    "guid": -1979500710,
+    "category": "formerjob"
+  },
+  "草药师": {
+    "name": "Trait_Staff_Fantasy_Rogue_Herbalist",
+    "guid": -1959809979,
+    "category": "staff"
+  },
+  "生存达人": {
+    "name": "Trait_Staff_Expert_ProstheticLeg",
+    "guid": -1808532383,
+    "category": "staff"
+  },
+  "破军杀龙": {
+    "name": "Trait_Staff_Fantasy_DefeatedDragon",
+    "guid": -1599384201,
+    "category": "staff"
+  },
+  "著名青蛙": {
+    "name": "Trait_FormerJob_Ghost_Frogborne_Scientist",
+    "guid": -1285736931,
+    "category": "formerjob"
+  },
+  "游侠": {
+    "name": "Trait_Staff_Fantasy_Ranger",
+    "guid": -2133335160,
+    "category": "staff"
+  },
+  "唯一": {
+    "name": "Trait_Unique_Ghost",
+    "guid": -528082258,
+    "category": "ghost"
+  },
+  "智者": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Teacher",
+    "guid": -340374619,
+    "category": "formerjob"
+  },
+  "治疗师": {
+    "name": "Trait_FormerJob_Ghost_Caveman_Healer",
+    "guid": -1965685186,
+    "category": "formerjob"
+  },
+  "哥布林": {
+    "name": "Trait_Archetype_Fantasy_Goblin",
+    "guid": -2175194,
+    "category": "guest"
+  },
+  "炼金术师": {
+    "name": "Trait_Staff_Fantasy_Wizard_Alchemist",
+    "guid": -1533899233,
+    "category": "staff"
+  },
+  "鱼人低语": {
+    "name": "Trait_FantasyExhibit_MarineLife_FishPerson",
+    "guid": -491256962,
+    "category": "fish"
+  },
+  "沉迷蜥蜴": {
+    "name": "Trait_Staff_Wildlife_LizardWizard",
+    "guid": -1859811093,
+    "category": "staff"
+  },
+  "黏死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Messy",
+    "guid": -1786147785,
+    "category": "ghost"
+  },
+  "弗莱明顿球员": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Team_Flemmington",
+    "guid": -587207952,
+    "category": "ghost"
+  },
+  "难忘诅咒": {
+    "name": "Trait_Ghost_AtlasSpiffenmore_BuzzBoost",
+    "guid": -1294280236,
+    "category": "ghost"
+  },
+  "诺伯斯泰德骑士": {
+    "name": "Trait_FormerJob_Ghost_Knight_Nobblestead",
+    "guid": -1748332636,
+    "category": "formerjob"
+  },
+  "矮人庇佑": {
+    "name": "Trait_Staff_Fantasy_DwarvenCharm",
+    "guid": -1995610285,
+    "category": "staff"
+  },
+  "捕鱼师": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Fisher",
+    "guid": -1859938195,
+    "category": "formerjob"
+  },
+  "教授": {
+    "name": "Trait_Archetype_Professor",
+    "guid": -1026101744,
+    "category": "guest"
+  },
+  "穴居人": {
+    "name": "Trait_Archetype_Caveman",
+    "guid": -614203836,
+    "category": "guest"
+  },
+  "布拉加德骑士": {
+    "name": "Trait_FormerJob_Ghost_Knight_Blaggard",
+    "guid": -1520845253,
+    "category": "formerjob"
+  },
+  "酒店员工": {
+    "name": "Trait_FormerJob_Ghost_Victorian_HotelStaff",
+    "guid": -1452598012,
+    "category": "staff"
+  },
+  "野人": {
+    "name": "Trait_Archetype_Yeti",
+    "guid": -1347410237,
+    "category": "guest"
+  },
+  "伟大巫师": {
+    "name": "Trait_FormerJob_Ghost_Unique_AtlusSpiffenmore",
+    "guid": -95122305,
+    "category": "formerjob"
+  },
+  "湿特兰蒂斯人": {
+    "name": "Trait_Archetype_Atlantean",
+    "guid": -728424895,
+    "category": "guest"
+  },
+  "猫奴": {
+    "name": "Trait_Staff_Wildlife_CatPerson",
+    "guid": -660254571,
+    "category": "staff"
+  },
+  "炮手": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Cannoneer",
+    "guid": -939736281,
+    "category": "formerjob"
+  },
+  "奶酪月球人": {
+    "name": "Trait_Archetype_Cheesemoonger",
+    "guid": -1969554314,
+    "category": "guest"
+  },
+  "旅人": {
+    "name": "Trait_FormerJob_Ghost_Yeti_AnyDecor",
+    "guid": -1613574885,
+    "category": "formerjob"
+  },
+  "哥布林老大": {
+    "name": "Trait_FormerJob_Ghost_Goblin_TopGoblin",
+    "guid": -1041268509,
+    "category": "formerjob"
+  },
+  "哲学家": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Psychiatrist",
+    "guid": -1065920153,
+    "category": "formerjob"
+  },
+  "死神的灵巧": {
+    "name": "Trait_Staff_Fantasy_DeathDexterity",
+    "guid": -2117499280,
+    "category": "staff"
+  },
+  "游乐发烧友": {
+    "name": "Trait_Archetype_ThrillSeeker",
+    "guid": -578620713,
+    "category": "guest"
+  },
+  "作家": {
+    "name": "Trait_FormerJob_Ghost_Yeti_Librarian",
+    "guid": -1650213662,
+    "category": "formerjob"
+  },
+  "扒手": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_Cook",
+    "guid": -978827069,
+    "category": "formerjob"
+  },
+  "昆虫恐惧症": {
+    "name": "Trait_Staff_Wildlife_Insectaphobic",
+    "guid": -1688716662,
+    "category": "staff"
+  },
+  "女巫": {
+    "name": "Trait_Archetype_Witch",
+    "guid": -1459363946,
+    "category": "guest"
+  },
+  "痴迷哺乳类": {
+    "name": "Trait_Staff_Wildlife_MammalMad",
+    "guid": -1205997732,
+    "category": "staff"
+  },
+  "熊头熊脑": {
+    "name": "Trait_Staff_Wildlife_BearBrained",
+    "guid": -1469232388,
+    "category": "staff"
+  },
+  "聪慧": {
+    "name": "Trait_Staff_Fantasy_Intelligence",
+    "guid": -1389472719,
+    "category": "staff"
+  },
+  "打手": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_Enforcer",
+    "guid": -1003195043,
+    "category": "formerjob"
+  },
+  "外向死人": {
+    "name": "Trait_Charactaristic_Ghost_Spirit_Social",
+    "guid": -621351955,
+    "category": "ghost"
+  },
+  "吸血鬼": {
+    "name": "Trait_Archetype_Vampire",
+    "guid": -1269824878,
+    "category": "guest"
+  },
+  "野外觅食": {
+    "name": "Trait_Ghost_Biff_BuzzBoost",
+    "guid": -1166250260,
+    "category": "ghost"
+  },
+  "幸运儿": {
+    "name": "Trait_Staff_Fantasy_Lucky",
+    "guid": -349207381,
+    "category": "staff"
+  },
+  "迷恋飞鸟": {
+    "name": "Trait_Staff_Wildlife_BirdBrained",
+    "guid": -1026555286,
+    "category": "staff"
+  },
+  "生物的悲泣": {
+    "name": "Trait_Characteristic_FIsh_Monster_LagoonCreature",
+    "guid": -1272669767,
+    "category": "fish"
+  },
+  "龙之力量": {
+    "name": "Trait_Staff_Fantasy_DraconicStrength",
+    "guid": -660144948,
+    "category": "staff"
+  },
+  "歌唱家": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Troubadour",
+    "guid": -889857986,
+    "category": "formerjob"
+  },
+  "学者": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Teacher",
+    "guid": -2096058830,
+    "category": "formerjob"
+  },
+  "船上厨师": {
+    "name": "Trait_FormerJob_Ghost_Pirate_Cook",
+    "guid": -1678610462,
+    "category": "formerjob"
+  },
+  "龙之智慧": {
+    "name": "Trait_Staff_Fantasy_DraconicWisdom",
+    "guid": -683677133,
+    "category": "staff"
+  },
+  "医生": {
+    "name": "Trait_FormerJob_Ghost_Victorian_Doctor",
+    "guid": -1638393530,
+    "category": "formerjob"
+  },
+  "永恒传奇": {
+    "name": "Trait_Ghost_ButchPickles_BuzzBoost",
+    "guid": -345911331,
+    "category": "ghost"
+  },
+  "植物发烧友": {
+    "name": "Trait_Archetype_Greenman",
+    "guid": -2016338393,
+    "category": "guest"
+  },
+  "艺术发烧友": {
+    "name": "Trait_Archetype_ArtEnthusiast",
+    "guid": -1776313889,
+    "category": "guest"
+  },
+  "首席菲茨普奇特": {
+    "name": "Trait_Ghost_MargaretFitzPocket_BuzzBoost",
+    "guid": -1941206440,
+    "category": "ghost"
+  },
+  "小头领": {
+    "name": "Trait_FormerJob_Ghost_Hellhole_Underboss",
+    "guid": -1696189446,
+    "category": "formerjob"
+  },
+  "协助抓捕": {
+    "name": "Trait_AngryBirds_HaltCriminals",
+    "guid": -1042958987,
+    "category": "other"
+  },
+  "极度恐慌": {
+    "name": "Trait_Staff_AberrationImpactHigh",
+    "guid": -1377875780,
+    "category": "staff"
+  },
+  "自由小鸟": {
+    "name": "Trait_AngryBirds_Red",
+    "guid": -1104738681,
+    "category": "other"
+  },
+  "恐慌": {
+    "name": "Trait_Staff_AberrationImpactLow",
+    "guid": -1185219234,
+    "category": "staff"
+  },
+  "天选役器": {
+    "name": "Trait_Character_Lamb_BuzzMultiplier",
+    "guid": -383786883,
+    "category": "other"
+  },
+  "恐慌不安": {
+    "name": "Trait_Staff_AberrationImpactMedium",
+    "guid": -1722302644,
+    "category": "staff"
+  },
+  "洒脱小羊": {
+    "name": "Trait_Character_Lamb",
+    "guid": -273377956,
+    "category": "other"
+  }
+}
