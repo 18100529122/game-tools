@@ -1,8 +1,17 @@
 {
-  "normal": 5,
-  "advanced": 15,
+  "normal": 20,
+  "advanced": 20,
   "rare": 20,
-  "legendary": 60,
-  "prism": 0,
-  "pity": 1
+  "legendary": 20,
+  "prism": 20,
+  "pity": 1,
+  "classWeights": {
+    "W": 20,
+    "A": 20,
+    "S": 15,
+    "M": 15,
+    "H": 15,
+    "D": 15
+  },
+  "joker": 10
 }

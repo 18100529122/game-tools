@@ -23,7 +23,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("slotbound-slotmod")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
 
 namespace SlotMod
 {
@@ -80,8 +80,16 @@ namespace SlotMod
                 .Replace("Unsupported game build: grade-roll function not found", "游戏版本不匹配：未找到品级抽取函数，请更新修改器")
                 .Replace("Battlefield unavailable", "战场模块不可用，等游戏完全加载后重试")
                 .Replace("Slot machine unavailable", "老虎机未就绪，进入游戏界面后重试")
-                .Replace("pityInstalled", "保底");
+                .Replace("pityInstalled", "保底")
+                .Replace("种类权重已生效(实时投影权重)", "单位种类概率已生效（实时投影）")
+                .Replace("种类权重已生效(符号权重表)", "单位种类概率已生效")
+                .Replace("种类权重已还原", "已恢复游戏原始种类概率")
+                .Replace("Unsupported symbol set:", "游戏版本不匹配：符号集合异常")
+                .Replace("Class percentages must sum to 100", "六项种类概率合计必须为 100")
+                .Replace("Invalid class weight:", "无效的种类概率")
+                .Replace("Invalid joker percent", "无效的小丑概率");
             for (int i = 0; i < Config.Keys.Length; i++) text = text.Replace(Config.Keys[i] + ":", Config.Labels[i] + "：");
+            for (int i = 0; i < Config.ClassKeys.Length; i++) text = text.Replace(Config.ClassKeys[i] + ":", Config.ClassLabels[i] + "：");
             return text.Replace("\n", Environment.NewLine);
         }
     }
@@ -90,10 +98,23 @@ namespace SlotMod
     {
         public static readonly string[] Keys = { "normal", "advanced", "rare", "legendary", "prism" };
         public static readonly string[] Labels = { "普通", "高级", "稀有", "传说", "凌彩" };
+        public static readonly string[] ClassKeys = { "W", "A", "S", "M", "H", "D" };
+        public static readonly string[] ClassLabels = { "战士", "弓箭手", "枪兵", "法师", "骑兵", "决斗者" };
         public readonly double[] Values;
+        public readonly double[] ClassValues;
+        public double Joker;
         public int Pity;
-        public Config(double[] values, int pity) { Values = (double[])values.Clone(); Pity = pity; Validate(); }
-        public static Config Default() { return new Config(new double[] { 30, 30, 20, 10, 10 }, 2); }
+        public Config(double[] values, int pity) : this(values, pity, null, 0) { }
+        public Config(double[] values, int pity, double[] classValues, double joker)
+        {
+            Values = (double[])values.Clone();
+            ClassValues = classValues == null ? (double[])DefaultClass().Clone() : (double[])classValues.Clone();
+            Joker = joker;
+            Pity = pity;
+            Validate();
+        }
+        public static double[] DefaultClass() { return new double[] { 20, 20, 20, 15, 15, 10 }; }
+        public static Config Default() { return new Config(new double[] { 30, 30, 20, 10, 10 }, 2, DefaultClass(), 0); }
         public void Validate()
         {
             if (Values.Length != 5) throw new ArgumentException("需要五项品级概率。");
@@ -105,6 +126,17 @@ namespace SlotMod
                 total += v;
             }
             if (Math.Abs(total - 100) > 0.00001) throw new ArgumentException("五项概率合计必须为 100%。");
+            if (ClassValues.Length != 6) throw new ArgumentException("需要六项种类概率。");
+            double ctotal = 0;
+            foreach (double v in ClassValues)
+            {
+                if (Double.IsNaN(v) || Double.IsInfinity(v) || v < 0 || v > 100)
+                    throw new ArgumentException("每项种类概率必须在 0% 到 100% 之间。");
+                ctotal += v;
+            }
+            if (Math.Abs(ctotal - 100) > 0.00001) throw new ArgumentException("六项种类概率合计必须为 100%。");
+            if (Double.IsNaN(Joker) || Double.IsInfinity(Joker) || Joker < 0 || Joker > 100)
+                throw new ArgumentException("小丑概率必须在 0% 到 100% 之间（0 = 不修改）。");
             if (Pity < 1 || Pity > 50) throw new ArgumentException("保底阈值必须在 1 到 50 次之间。");
         }
         public string ToLua()
@@ -114,12 +146,23 @@ namespace SlotMod
             for (int i = 0; i < 5; i++) fields.Add(Keys[i] + "=" + Values[i].ToString("R", CultureInfo.InvariantCulture));
             return "{" + String.Join(",", fields.ToArray()) + "}";
         }
+        public string ClassToLua()
+        {
+            Validate();
+            var cfields = new List<string>();
+            for (int i = 0; i < 6; i++) cfields.Add(ClassKeys[i] + "=" + ClassValues[i].ToString("R", CultureInfo.InvariantCulture));
+            return "{" + String.Join(",", cfields.ToArray()) + "}";
+        }
         public string ToJson()
         {
             Validate();
             var fields = new List<string>();
             for (int i = 0; i < 5; i++) fields.Add("  \"" + Keys[i] + "\": " + Values[i].ToString("R", CultureInfo.InvariantCulture));
-            return "{\r\n" + String.Join(",\r\n", fields.ToArray()) + ",\r\n  \"pity\": " + Pity.ToString(CultureInfo.InvariantCulture) + "\r\n}\r\n";
+            var cfields = new List<string>();
+            for (int i = 0; i < 6; i++) cfields.Add("    \"" + ClassKeys[i] + "\": " + ClassValues[i].ToString("R", CultureInfo.InvariantCulture));
+            return "{\r\n" + String.Join(",\r\n", fields.ToArray()) + ",\r\n  \"pity\": " + Pity.ToString(CultureInfo.InvariantCulture)
+                + ",\r\n  \"classWeights\": {\r\n" + String.Join(",\r\n", cfields.ToArray()) + "\r\n  }"
+                + ",\r\n  \"joker\": " + Joker.ToString("R", CultureInfo.InvariantCulture) + "\r\n}\r\n";
         }
         public static Config Parse(string json)
         {
@@ -135,11 +178,27 @@ namespace SlotMod
                     throw new ArgumentException("配置缺少有效数字：" + Config.Keys[i]);
                 values[i] = Convert.ToDouble(v, CultureInfo.InvariantCulture);
             }
+            var classValues = DefaultClass();
+            object cw;
+            if (data.TryGetValue("classWeights", out cw) && cw is Dictionary<string, object>)
+            {
+                var cdata = (Dictionary<string, object>)cw;
+                for (int i = 0; i < 6; i++)
+                {
+                    object v;
+                    if (cdata.TryGetValue(Config.ClassKeys[i], out v) && (v is int || v is long || v is decimal || v is double || v is float))
+                        classValues[i] = Convert.ToDouble(v, CultureInfo.InvariantCulture);
+                }
+            }
             int pity = 2;
             object p;
             if (data.TryGetValue("pity", out p) && (p is int || p is long || p is decimal || p is double || p is float))
                 pity = Convert.ToInt32(p, CultureInfo.InvariantCulture);
-            return new Config(values, pity);
+            double joker = 0;
+            object j;
+            if (data.TryGetValue("joker", out j) && (j is int || j is long || j is decimal || j is double || j is float))
+                joker = Convert.ToDouble(j, CultureInfo.InvariantCulture);
+            return new Config(values, pity, classValues, joker);
         }
     }
 
@@ -182,7 +241,9 @@ namespace SlotMod
             return text
                 .Replace("__ACTION__", "\"" + action + "\"")
                 .Replace("__WEIGHTS__", config == null ? "{}" : config.ToLua())
-                .Replace("__PITY__", (config == null ? 2 : config.Pity).ToString(CultureInfo.InvariantCulture));
+                .Replace("__PITY__", (config == null ? 2 : config.Pity).ToString(CultureInfo.InvariantCulture))
+                .Replace("__CLASS_WEIGHTS__", config == null ? "{}" : config.ClassToLua())
+                .Replace("__JOKER__", (config == null ? 0 : config.Joker).ToString("R", CultureInfo.InvariantCulture));
         }
         public static string DllPath()
         {
@@ -426,9 +487,12 @@ namespace SlotMod
     {
         private readonly ConfigStore store;
         private readonly NumericUpDown[] fields = new NumericUpDown[5];
+        private readonly NumericUpDown[] classFields = new NumericUpDown[6];
         private readonly NumericUpDown pityField = new NumericUpDown();
+        private readonly NumericUpDown jokerField = new NumericUpDown();
         private readonly CheckBox autoBox = new CheckBox();
         private readonly Label total = new Label();
+        private readonly Label classTotal = new Label();
         private readonly Label connection = new Label();
         private readonly TextBox output = new TextBox();
         private readonly List<Button> buttons = new List<Button>();
@@ -447,7 +511,7 @@ namespace SlotMod
             ForeColor = ink;
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
-            ClientSize = new Size(744, 750);
+            ClientSize = new Size(744, 1060);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -455,11 +519,11 @@ namespace SlotMod
             store = new ConfigStore(AppDomain.CurrentDomain.BaseDirectory);
 
             AddLabel("slotbound-slotmod", 28, 18, 520, 50, 19F, ink, FontStyle.Bold);
-            AddLabel("单位品级概率 + 转动保底修改器", 30, 70, 650, 30, 11F, muted, FontStyle.Regular);
+            AddLabel("单位品级概率 + 单位种类概率 + 转动保底修改器", 30, 70, 650, 30, 11F, muted, FontStyle.Regular);
             connection.SetBounds(30, 110, 680, 28); connection.ForeColor = muted; Controls.Add(connection);
 
             var card = new Panel { BackColor = Color.White };
-            card.SetBounds(28, 146, 688, 352); Controls.Add(card);
+            card.SetBounds(28, 146, 688, 300); Controls.Add(card);
             var heading = new Label { Text = "品级分配", Font = new Font(Font, FontStyle.Bold) };
             heading.SetBounds(20, 16, 230, 26); card.Controls.Add(heading);
             var caption = new Label { Text = "五项合计需为 100%", ForeColor = muted, TextAlign = ContentAlignment.MiddleRight };
@@ -479,23 +543,48 @@ namespace SlotMod
             pityField.Minimum = 1; pityField.Maximum = 50; pityField.Increment = 1; pityField.TextAlign = HorizontalAlignment.Right;
             pityField.SetBounds(472, 240, 144, 30); card.Controls.Add(pityField);
             var pityUnit = new Label { Text = "次", ForeColor = muted }; pityUnit.SetBounds(630, 243, 30, 26); card.Controls.Add(pityUnit);
-            autoBox.Text = "自动生效：监视游戏启动，自动注入并应用（每次开游戏无需手动操作）";
-            autoBox.SetBounds(40, 285, 620, 28); card.Controls.Add(autoBox);
-            total.SetBounds(22, 318, 630, 26); total.TextAlign = ContentAlignment.MiddleRight; card.Controls.Add(total);
+            total.SetBounds(22, 272, 630, 26); total.TextAlign = ContentAlignment.MiddleRight; card.Controls.Add(total);
 
-            Button apply = AddButton("应用并保存", 28, 516, 214, true);
+            var card2 = new Panel { BackColor = Color.White };
+            card2.SetBounds(28, 456, 688, 296); Controls.Add(card2);
+            var heading2 = new Label { Text = "单位种类概率", Font = new Font(Font, FontStyle.Bold) };
+            heading2.SetBounds(20, 14, 230, 26); card2.Controls.Add(heading2);
+            var caption2 = new Label { Text = "六项合计需为 100%", ForeColor = muted, TextAlign = ContentAlignment.MiddleRight };
+            caption2.SetBounds(410, 14, 252, 26); card2.Controls.Add(caption2);
+            Color[] classColors = { Color.FromArgb(196, 88, 60), Color.FromArgb(58, 141, 121), Color.FromArgb(88, 108, 196), Color.FromArgb(147, 71, 196), Color.FromArgb(184, 140, 24), Color.FromArgb(104, 117, 137) };
+            for (int i = 0; i < 6; i++)
+            {
+                int y = 48 + i * 34;
+                var dot = new Panel { BackColor = classColors[i] }; dot.SetBounds(23, y + 7, 5, 14); card2.Controls.Add(dot);
+                var label = new Label { Text = Config.ClassLabels[i], ForeColor = ink }; label.SetBounds(40, y + 2, 180, 28); card2.Controls.Add(label);
+                classFields[i] = new NumericUpDown { Minimum = 0, Maximum = 100, DecimalPlaces = 3, Increment = 1, TextAlign = HorizontalAlignment.Right };
+                classFields[i].SetBounds(472, y, 144, 30); classFields[i].ValueChanged += delegate { UpdateTotal(); }; card2.Controls.Add(classFields[i]);
+                var percent = new Label { Text = "%", ForeColor = muted }; percent.SetBounds(630, y + 2, 30, 26); card2.Controls.Add(percent);
+            }
+            var jokerLabel = new Label { Text = "小丑（特殊符号）出现概率，0 = 不修改", ForeColor = ink };
+            jokerLabel.SetBounds(40, 250, 420, 28); card2.Controls.Add(jokerLabel);
+            jokerField.Minimum = 0; jokerField.Maximum = 100; jokerField.DecimalPlaces = 3; jokerField.Increment = 1; jokerField.TextAlign = HorizontalAlignment.Right;
+            jokerField.SetBounds(472, 247, 144, 30); card2.Controls.Add(jokerField);
+            var jokerUnit = new Label { Text = "%", ForeColor = muted }; jokerUnit.SetBounds(630, 250, 30, 26); card2.Controls.Add(jokerUnit);
+            classTotal.SetBounds(22, 272, 630, 22); classTotal.TextAlign = ContentAlignment.MiddleRight; card2.Controls.Add(classTotal);
+
+            autoBox.Text = "自动生效：监视游戏启动，自动注入并应用（每次开游戏无需手动操作）";
+            autoBox.SetBounds(40, 766, 620, 28); Controls.Add(autoBox);
+
+            Button apply = AddButton("应用并保存", 28, 806, 214, true);
             apply.Click += async delegate { await Act("apply"); };
-            Button status = AddButton("读取当前状态", 256, 516, 214, false);
+            Button status = AddButton("读取当前状态", 256, 806, 214, false);
             status.Click += async delegate { await Act("status"); };
-            Button restore = AddButton("恢复游戏原概率", 484, 516, 232, false);
+            Button restore = AddButton("恢复游戏原概率", 484, 806, 232, false);
             restore.Click += async delegate { await Act("restore"); };
 
-            output.SetBounds(28, 576, 688, 110);
+            output.SetBounds(28, 862, 688, 110);
             output.Multiline = true; output.ReadOnly = true; output.BorderStyle = BorderStyle.FixedSingle;
             output.BackColor = Color.White; output.ForeColor = ink; output.ScrollBars = ScrollBars.Vertical;
             Controls.Add(output);
-            AddLabel("保底说明：连续 N 次转动没出英雄单位时，下一次转动强制出单位（出单位后重新计数）。", 28, 694, 690, 24, 9F, muted, FontStyle.Regular);
-            AddLabel("游戏重启后：概率失效；若勾选自动生效则会自动重新应用。核心道具升品等沿用游戏逻辑。", 28, 717, 690, 22, 9F, muted, FontStyle.Regular);
+            AddLabel("保底说明：连续 N 次转动没出英雄单位时，下一次转动强制出单位（出单位后重新计数）。", 28, 980, 690, 24, 9F, muted, FontStyle.Regular);
+            AddLabel("种类说明：种类 = 转盘符号（战士/弓箭手/枪兵/法师/骑兵/决斗者），小丑为特殊符号，默认只在特定核心下出现。", 28, 1002, 690, 24, 9F, muted, FontStyle.Regular);
+            AddLabel("游戏重启后：概率失效；若勾选自动生效则会自动重新应用。核心道具升品等沿用游戏逻辑。", 28, 1024, 690, 22, 9F, muted, FontStyle.Regular);
             try
             {
                 Config c = store.Load();
@@ -550,7 +639,9 @@ namespace SlotMod
         private void SetValues(Config config)
         {
             for (int i = 0; i < 5; i++) fields[i].Value = (decimal)config.Values[i];
+            for (int i = 0; i < 6; i++) classFields[i].Value = (decimal)config.ClassValues[i];
             pityField.Value = Math.Max(1, Math.Min(50, config.Pity));
+            jokerField.Value = (decimal)Math.Max(0, Math.Min(100, config.Joker));
             UpdateTotal();
         }
         private void UpdateTotal()
@@ -558,6 +649,9 @@ namespace SlotMod
             decimal sum = 0; foreach (NumericUpDown f in fields) if (f != null) sum += f.Value;
             total.Text = "合计  " + sum.ToString("0.###", CultureInfo.CurrentCulture) + "%";
             total.ForeColor = sum == 100 ? Color.FromArgb(31, 132, 83) : Color.FromArgb(194, 60, 52);
+            decimal csum = 0; foreach (NumericUpDown f in classFields) if (f != null) csum += f.Value;
+            classTotal.Text = "种类合计  " + csum.ToString("0.###", CultureInfo.CurrentCulture) + "%";
+            classTotal.ForeColor = csum == 100 ? Color.FromArgb(31, 132, 83) : Color.FromArgb(194, 60, 52);
         }
         private void UpdateConnection()
         {
@@ -572,13 +666,15 @@ namespace SlotMod
             busy = true;
             foreach (Button b in buttons) b.Enabled = false;
             foreach (NumericUpDown f in fields) f.Enabled = false;
+            foreach (NumericUpDown f in classFields) f.Enabled = false;
             try
             {
                 Config config = null;
                 if (action == "apply")
                 {
                     var values = new double[5]; for (int i=0;i<5;i++) values[i]=(double)fields[i].Value;
-                    config = new Config(values, (int)pityField.Value);
+                    var classValues = new double[6]; for (int i=0;i<6;i++) classValues[i]=(double)classFields[i].Value;
+                    config = new Config(values, (int)pityField.Value, classValues, (double)jokerField.Value);
                     store.Save(config);
                 }
                 output.Text = action == "apply" ? "配置已保存，正在应用到游戏…" : "正在连接游戏…";
@@ -596,6 +692,7 @@ namespace SlotMod
                 {
                     foreach (Button b in buttons) b.Enabled = true;
                     foreach (NumericUpDown f in fields) f.Enabled = true;
+                    foreach (NumericUpDown f in classFields) f.Enabled = true;
                     UpdateConnection();
                 }
             }
